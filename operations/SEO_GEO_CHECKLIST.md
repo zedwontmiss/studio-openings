@@ -175,7 +175,8 @@ Use these exact statuses.
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
 - [x] Verify About preview commit `1830437` on 29 November 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the copy, footer links and layout at 320, 375 and 1280 px. The Preview response returned `noindex, nofollow`.
 - [x] Center the About text and revise it in Falah’s voice. Include architectural design, why he makes Studio Openings, and his Twitter link.
-- [ ] Verify and review the revised About Preview.
+- [x] Verify revised About Preview commit `1b00839` on 29 November 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the copy, center alignment, footer and Twitter links at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
+- [ ] Review the revised wording in Preview.
 
 ## Resume and measurement
 
