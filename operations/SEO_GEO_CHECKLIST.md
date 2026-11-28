@@ -178,7 +178,7 @@ Use these exact statuses.
 - [x] Verify revised About Preview commit `1b00839` on 29 November 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the copy, center alignment, footer and Twitter links at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
 - [x] Restore the original credo and add a short paragraph about looking for creative work. Keep the layout centered and remove the personal details.
 - [x] Verify expanded About Preview commit `aaba6bd`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the exact copy and centered layout at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
-- [ ] Review the expanded wording in Preview.
+- [x] Publish the expanded About credo with the owner’s approval. Production commit `51f8a84` matched the reviewed release tree and Cloudflare deployment `9537beb6-d9c4-4a6a-b5dc-06f22af4bded` passed. Live Chromium verified the copy and centered layout at 320, 375 and 1280 px. All six studio links prepared for outreach were checked against their live profiles.
 
 ## Resume and measurement
 
