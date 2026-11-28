@@ -170,6 +170,11 @@ Use these exact statuses.
 - [x] Receive the owner's release approval and verify production commit `cfaface` on 28 November 2026. The production tree matched the approved release candidate. Cloudflare Pages deployment `aefaf7e8-2930-4a76-a675-e597bf0a291c` passed. All ten live discipline pages served the expected descriptions and self-canonicals with indexing allowed. The sitemap retained the same 135 URLs.
 - [ ] Compare that baseline with the next 28-day period before expanding the pilot. Measure Bing visibility and actual site visits separately when reports are available.
 
+## Milestone · About credo
+
+- [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
+- [ ] Verify the deployed About preview and review the wording with the owner.
+
 ## Resume and measurement
 
 1. Read `AGENTS.md` and fetch current development/main refs. Keep the November baseline immutable and add changed evidence to this file with date, SHA, environment and relevant source links.
