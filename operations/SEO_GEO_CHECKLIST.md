@@ -177,7 +177,8 @@ Use these exact statuses.
 - [x] Center the About text and revise it in Falah’s voice. Include architectural design, why he makes Studio Openings, and his Twitter link.
 - [x] Verify revised About Preview commit `1b00839` on 29 November 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the copy, center alignment, footer and Twitter links at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
 - [x] Restore the original credo and add a short paragraph about looking for creative work. Keep the layout centered and remove the personal details.
-- [ ] Verify and review the expanded credo in Preview.
+- [x] Verify expanded About Preview commit `aaba6bd`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the exact copy and centered layout at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
+- [ ] Review the expanded wording in Preview.
 
 ## Resume and measurement
 
