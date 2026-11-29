@@ -183,7 +183,7 @@ Use these exact statuses.
 ## Milestone · Article index cleanup
 
 - [x] Keep featured and selected guides out of the visible archive while keeping them searchable.
-- [ ] Verify browsing, rotation and search on Preview.
+- [x] Verify Preview commit `7350a45`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified all six guides appear once through six daily rotations, at 320 and 1280 px, when clearing a query and in the static fallback. Searches still found the London and New York guides. Preview returned `noindex, nofollow`.
 
 ## Resume and measurement
 
