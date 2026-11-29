@@ -63,6 +63,7 @@
 .editorial-avatar.editorial-avatar-brand{background:#FFEE8C;color:#000;box-shadow:none}
 .so-editorial-magazine{margin:18px 0 0}
 .so-editorial-magazine[hidden]{display:none!important}
+#jobs:not(.global-query-active) #editorial-list [data-editorial-highlighted]{display:none}
 .so-editorial-lead{background:#FFEE8C;color:#111;padding:28px 30px 30px}
 .so-editorial-eyebrow{font:700 11px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 18px}
 .so-editorial-lead h2{font:700 48px/1.02 Helvetica,Arial,sans-serif;letter-spacing:-.045em;max-width:800px;margin:0 0 16px}

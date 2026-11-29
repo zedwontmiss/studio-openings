@@ -22,3 +22,11 @@ assert.ok(read("article.html").includes('class="so-signal-square" data-signal-co
 assert.ok(read("article.html").includes("Read SIGNAL →"));
 
 assert.ok(!read('article.html').includes('/article/when-a-design-studio-becomes-a-platform'));
+
+const articleIndex=read('article.html');
+const [magazine,archive]=articleIndex.split('id="editorial-list"');
+const highlights=[...magazine.matchAll(/href="(\/article\/[a-z0-9-]+)"/g)].map(match=>match[1]);
+const featuredRows=[...archive.matchAll(/<article[^>]*data-editorial-highlighted[^>]*><h2><a href="([^"]+)"/g)].map(match=>match[1]);
+assert.deepEqual(featuredRows.sort(),[...new Set(highlights)].sort(),'Feature and selected articles must be marked for archive deduplication');
+assert.equal([...archive.matchAll(/class="editorial-card"/g)].length,source.articles.filter(article=>article.status==='published').length,'Search must still retain every published article');
+assert.ok(!output.get('article.html').includes('so-editorial-archive-label'),'Show the archive heading only when archive entries are visible');

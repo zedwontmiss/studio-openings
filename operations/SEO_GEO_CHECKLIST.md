@@ -180,6 +180,11 @@ Use these exact statuses.
 - [x] Verify expanded About Preview commit `aaba6bd`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions and Cloudflare Pages passed. Chromium verified the exact copy and centered layout at 320, 375 and 1280 px. Preview returned `noindex, nofollow`.
 - [x] Publish the expanded About credo with the owner’s approval. Production commit `51f8a84` matched the reviewed release tree and Cloudflare deployment `9537beb6-d9c4-4a6a-b5dc-06f22af4bded` passed. Live Chromium verified the copy and centered layout at 320, 375 and 1280 px. All six studio links prepared for outreach were checked against their live profiles.
 
+## Milestone · Article index cleanup
+
+- [x] Keep featured and selected guides out of the visible archive while keeping them searchable.
+- [ ] Verify browsing, rotation and search on Preview.
+
 ## Resume and measurement
 
 1. Read `AGENTS.md` and fetch current development/main refs. Keep the November baseline immutable and add changed evidence to this file with date, SHA, environment and relevant source links.
