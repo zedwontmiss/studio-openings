@@ -2061,7 +2061,12 @@
       "overview": "Animation studio launched in 2023 by a directing duo working across independent shorts, music videos and games.",
       "jobQuery": "WOMBOT",
       "website": "https://wombot.studio/",
-      "foundingYear": 2023
+      "foundingYear": 2023,
+      "selectedProjectIds": [
+        "wombot-odetari",
+        "wombot-noibs"
+      ],
+      "projectNarrative": "A game can be the brief or the visual reference. The [[wombot-odetari]] turn tracks into imagined game levels, mixing 2D and 3D animation. The duo also helped shape the look and story of [[wombot-noibs]], Oddlark’s game about building creatures to impress a panel of judges."
     },
     {
       "id": "paramedia",
@@ -2124,7 +2129,12 @@
       "overview": "Montreal design practice founded in 2024, working across visual identity and art direction.",
       "jobQuery": "Martha",
       "website": "https://www.frommartha.com/",
-      "foundingYear": 2024
+      "foundingYear": 2024,
+      "selectedProjectIds": [
+        "martha-printemps-du-mac",
+        "martha-ada"
+      ],
+      "projectNarrative": "The audience might be walking into a party or getting to know a software company. The studio helped create the Carpe Noctem campaign for [[martha-printemps-du-mac]], the Montréal contemporary art museum’s 2026 fundraiser. It also refreshed the visual identity of [[martha-ada]], a customer service software company."
     },
     {
       "id": "pandora-studio",
@@ -2282,7 +2292,13 @@
       "overview": "Independent Tokyo design studio established in 2020 by Soichiro Tanaka, producing furniture, lighting and objects.",
       "jobQuery": "SOTANAKA",
       "website": "https://sotanaka.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "sotanaka-uneri",
+        "sotanaka-curly",
+        "sotanaka-c-ya"
+      ],
+      "projectNarrative": "Tanaka finds forms in things people pass every day. In [[sotanaka-uneri]], pruned branches from Tokyo streets and fallen wood from local parks become furniture. [[sotanaka-curly]] uses the bend paper keeps after being rolled to shape a lampshade, while [[sotanaka-c-ya]] recasts a Japanese roadside mirror in copper and concrete."
     },
     {
       "id": "synosys-design",
@@ -2315,7 +2331,12 @@
       "overview": "Tokyo experimental design practice founded in 2019, working across spaces, branding and experiences.",
       "jobQuery": "Synosys Design",
       "website": "https://synosys-design.com/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "selectedProjectIds": [
+        "synosys-design-renga",
+        "synosys-design-shotoen"
+      ],
+      "projectNarrative": "Its interiors serve different kinds of gathering, from the workday to a shared meal. The studio led design and project management for the [[synosys-design-renga]] in Tokyo. In Yamagata, its team helped turn a longstanding gathering place into [[synosys-design-shotoen]], a wood-fired restaurant."
     },
     {
       "id": "labsixfive",
@@ -2347,7 +2368,12 @@
       "overview": "Singapore studio founded in 2019, working across illustration, graphic design and computer-generated imagery.",
       "jobQuery": "LABSIXFIVE",
       "website": "https://www.labsixfive.com/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "selectedProjectIds": [
+        "labsixfive-puma-flagship",
+        "labsixfive-jetstar"
+      ],
+      "projectNarrative": "Some of that work turns up in public, on an ordinary trip through the city. For the [[labsixfive-puma-flagship]], the studio worked with A&C Atelier on two interactive 3D pieces inspired by Singapore’s public housing and national flower. Its [[labsixfive-jetstar]] took interactive illustrations into five of the city’s train stations."
     },
     {
       "id": "neue-graphic",
@@ -2421,7 +2447,12 @@
       "overview": "Tokyo art studio founded in 2020 by Takahiro Matsuo, creating light-based installations and objects.",
       "jobQuery": "EMISSION",
       "website": "https://www.lucent-design.co.jp/en/emission/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "emission-omotesando-hills",
+        "emission-aura-shenzhen"
+      ],
+      "projectNarrative": "Prisms give light a physical form and change how it moves through a room. The ten-metre [[emission-omotesando-hills]] filled a Tokyo atrium with moving patterns timed to music. For [[emission-aura-shenzhen]], a permanent chandelier in the Mandarin Oriental Shenzhen lobby, the studio took its cue from the way salt crystals form."
     },
     {
       "id": "kiq",
@@ -2643,7 +2674,12 @@
       "overview": "Design agency established in 2022, working across hospitality interiors, furniture and contemporary art production.",
       "jobQuery": "studioTASU",
       "website": "https://studiotasu.com/",
-      "foundingYear": 2022
+      "foundingYear": 2022,
+      "selectedProjectIds": [
+        "studiotasu-pebble-sofa",
+        "studiotasu-bar-red"
+      ],
+      "projectNarrative": "The practice works at the scale of a piece of furniture as well as an entire room. For the [[studiotasu-pebble-sofa]], WKND Lab designed the piece and studioTASU directed textile development and production in Japan. Its hospitality interiors include [[studiotasu-bar-red]] at the seven x seven hotel on Ishigaki."
     },
     {
       "id": "niceworkshop",
@@ -3009,7 +3045,12 @@
       "overview": "Amsterdam creative technology practice founded in 2020, producing virtual and mixed-reality experiences.",
       "jobQuery": "Studio Vrij",
       "website": "https://www.studio-vrij.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "studio-vrij-tulip-mania",
+        "studio-vrij-chaos-in-the-lab"
+      ],
+      "projectNarrative": "Its virtual worlds give visitors something to figure out for themselves. In [[studio-vrij-tulip-mania]], two players enter a seventeenth-century Amsterdam inn and take part in a tulip bulb auction. For Cinekid Festival, the studio worked with BNNVARA on [[studio-vrij-chaos-in-the-lab]], where children experiment with ways to put out a simulated fire."
     },
     {
       "id": "nxt-museum",
@@ -3249,7 +3290,12 @@
       "overview": "Interdisciplinary design studio established in 2020, combining interiors, furniture, art curation and creative direction.",
       "jobQuery": "Atelier LK",
       "website": "https://atelier-lk.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "atelier-lk-nordic-knots",
+        "atelier-lk-frieze-new-york"
+      ],
+      "projectNarrative": "An existing room can become an exhibition in its hands. At its No. 43 gallery in London, the studio styled the [[atelier-lk-nordic-knots]] alongside vintage furniture and contemporary art. For [[atelier-lk-frieze-new-york]], it brought art, design and twentieth-century furniture into an Upper East Side townhouse."
     },
     {
       "id": "marie-jagd",
