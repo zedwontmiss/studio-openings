@@ -204,7 +204,7 @@ Use these exact statuses.
 - [x] Schedule the weekly GPT-assisted research draft in Codex for Monday mornings. Drafts include candidate checks and sourced paragraphs for review. The existing studio compiler handles validation and page generation.
 - [x] Prepare the first batch. Add House of Leon to bring the directory to 107 and expand IDEO, MoMA PS1 and Nxt Museum to two projects each. Link House of Leon from the Los Angeles directory.
 - [x] Verify Preview commit `34567c2`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Live checks verified the four revised introductions, eight official source links, the unchanged Order reference and 107 profiles in Studio search and the sitemap. Chromium checked all five referenced pages at phone and desktop widths.
-- [ ] Release the first weekly batch after owner review.
+- [x] Release the first weekly batch on 1 December 2026 with owner approval. Production commit `163a784` matched the tested release tree. Cloudflare deployment `64c4ad03-ac3a-47a2-9090-79d28f82de90` succeeded. Verify four live introductions and eight source links, Order’s reference paragraph, and 107 profiles in the directory, search and sitemap. Chromium passed at 320 and 1280 px.
 
 ## Milestone · About credo
 
