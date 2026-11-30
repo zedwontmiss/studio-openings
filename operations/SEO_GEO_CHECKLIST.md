@@ -176,6 +176,14 @@ Use these exact statuses.
 - [x] Release the three approved profiles to production on 30 November 2026. Commit `f991b64` passed Cloudflare Pages deployment `cf225296-f1d1-40d9-8091-b51a4470e66d`. Live checks confirmed the revised copy, official source links, self-canonicals, indexing eligibility and sitemap membership for all three profiles.
 - [ ] Compare that baseline with the next 28-day period before expanding the pilot. Measure Bing visibility and actual site visits separately when reports are available.
 
+## Milestone · Nine existing studio profiles
+
+- [x] Verify the 100-profile baseline on 30 November 2026. All 100 profiles appear in the live Studio index and sitemap. Google index coverage for this profile set requires separate Search Console data.
+- [x] Add one work example and official source link to three existing profiles per category: SOTANAKA, Synosys Design and Atelier LK; WOMBOT, LABSIXFIVE and Martha; EMISSION, studioTASU and Studio Vrij.
+- [x] Add four direct Studio profile links from the Industrial, Interior and Graphic discipline guides. The Motion and Culture guides already link to the other five profiles.
+- [ ] Verify the live Preview and share links for review.
+- [ ] Record profile-level indexing and impressions after production approval and release.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.

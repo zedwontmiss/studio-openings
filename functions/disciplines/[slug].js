@@ -18,10 +18,9 @@ export async function onRequestGet({params,request}){
  const links=DISCIPLINE_SLUGS.filter(k=>k!==slug).map(k=>'<a href="/disciplines/'+k+'">'+esc(DISCIPLINES[k].label)+'</a>').join(' · ');
  const focus=item.focus.map(x=>'<li>'+esc(x)+'</li>').join('');
  const listUrl='/?q='+encodeURIComponent(disciplineQuery(slug))+'#jobs';
- const guideHtml=guide?`
-${guide.sections.map(({title,text})=>'<h2>'+esc(title)+'</h2><p>'+esc(text)+'</p>').join('')}
-<h2>Explore these practices</h2><ul>${resourceLinks(guide.studios)}</ul>
-<h2>Related reading</h2><ul>${resourceLinks(guide.articles)}</ul>`:'';
+ const guideSections=guide?.sections?.map(({title,text})=>'<h2>'+esc(title)+'</h2><p>'+esc(text)+'</p>').join('')||'';
+ const guideStudios=guide?.studios?.length?'<h2>Explore these practices</h2><ul>'+resourceLinks(guide.studios)+'</ul>':'';
+ const guideArticles=guide?.articles?.length?'<h2>Related reading</h2><ul>'+resourceLinks(guide.articles)+'</ul>':'';
  const html=`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <title>${name} | Studio Openings</title>
@@ -41,7 +40,7 @@ a{color:#151515}.cta{display:inline-block;color:white;background:#111;text-decor
 <h2>What this discipline covers</h2><ul>${focus}</ul>
 <h2>Before applying</h2><p>${tip}</p>
 <p>Openings change regularly. Use the live directory below for currently available listings, salary information when disclosed, and the original source link. No vacancy count or availability is implied by this page.</p>
-<a class="cta" href="${listUrl}">Browse ${esc(item.label)} openings</a>${guideHtml}
+<a class="cta" href="${listUrl}">Browse ${esc(item.label)} openings</a>${guideSections}${guideStudios}${guideArticles}
 <h2>Explore other creative disciplines</h2><p class="other">${links}</p>
 </main><footer>Studio Openings · <a href="/about">About</a> · <a href="/contact">Contact</a></footer>
 </body></html>`;
