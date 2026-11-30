@@ -173,6 +173,7 @@ Use these exact statuses.
 - [x] Compare all 60 URLs from the owner’s November Search Console export for Crawled – currently not indexed with the 135-URL live sitemap. Only IDEO, MoMA PS1 and Nxt Museum appear in the sitemap. All three served HTTP 200 with self-canonicals and indexing allowed. The 56 search variants returned the canonical Jobs, Studio or Article hub and are absent from the sitemap. The submission configuration endpoint served JSON with `noindex, nofollow` and is absent from the sitemap.
 - [x] Prepare sourced profile descriptions for the three canonical candidates in Preview. Use IDEO’s Apple mouse case study, MoMA PS1’s Greater New York 2026 exhibition, and Nxt Museum’s Show Me the Light event.
 - [x] Verify Preview commit `d4d363a`. GitHub Actions and Cloudflare Pages passed. Live Preview verification checked each profile’s revised summary, official evidence link, production canonical, sitemap membership and Preview noindex header.
+- [x] Release the three approved profiles to production on 30 November 2026. Commit `f991b64` passed Cloudflare Pages deployment `cf225296-f1d1-40d9-8091-b51a4470e66d`. Live checks confirmed the revised copy, official source links, self-canonicals, indexing eligibility and sitemap membership for all three profiles.
 - [ ] Compare that baseline with the next 28-day period before expanding the pilot. Measure Bing visibility and actual site visits separately when reports are available.
 
 ## Milestone · About credo
