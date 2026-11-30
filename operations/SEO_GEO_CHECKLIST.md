@@ -188,6 +188,7 @@ Use these exact statuses.
 - [x] Verify paragraph Preview commit `2779fa4`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Both Preview addresses served the authored paragraphs with all 19 inline links and production canonicals. Three control profiles retained their existing introductions. Chromium verified the nine profiles at 320 and 1280 px. All 100 profile URLs remained in the sitemap.
 - [x] Write a studio-specific bridge between the overview and the projects in each of the nine profiles. Add this transition to the editorial guidance for future introductions.
 - [x] Verify Preview commit `b234edd`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Both Preview addresses served the nine revised introductions with all 19 inline project links, and Chromium verified the layout at 320 and 1280 px.
+- [x] Release the owner-approved batch to production on 1 December 2026. Commit `39e8e6f` matched the tested release tree. Cloudflare Pages deployment `93bbefc7-d929-465f-8721-37fc8d9d3c40` succeeded. Live verification confirmed nine revised introductions, 19 project links, direct profile links and jobs buttons on five discipline guides, and all 100 profile sitemap entries. The profiles served HTTP 200 with self-canonicals and indexing allowed. Chromium checked all nine at 320 and 1280 px.
 - [ ] Record profile-level indexing and impressions after production approval and release.
 
 ## Milestone · About credo
