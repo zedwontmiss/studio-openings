@@ -183,7 +183,7 @@ Use these exact statuses.
 - [x] Add four direct Studio profile links from the Industrial, Interior and Graphic discipline guides. The Motion and Culture guides already link to the other five profiles.
 - [x] Verify Preview commit `44382d0`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions, and Cloudflare Pages passed. The exact Preview served nine revised profiles with official links and production canonicals, all five linking guides, and all 100 profile sitemap entries. Chromium opened all nine from their guides and verified the source links and layout at 320 and 1280 px. Preview returned `noindex`.
 - [x] Apply the editorial standard to the same nine profiles. Each Selected work section contains two or three credited, officially sourced projects. Record 19 reviewed projects and check the minimum, maximum, distinctness, attribution and source requirements.
-- [ ] Verify the revised Selected work sections on the live Preview.
+- [x] Verify Preview commit `11d89f3`. GitHub Actions and Cloudflare Pages passed. Both Preview addresses served 19 entries across nine profiles with the expected credits, official links and production canonicals. All 19 project links returned HTTP 200. Three control profiles omitted Selected work, and the sitemap retained all 100 profile entries. Chromium verified the section at 320 and 1280 px.
 - [ ] Record profile-level indexing and impressions after production approval and release.
 
 ## Milestone · About credo
