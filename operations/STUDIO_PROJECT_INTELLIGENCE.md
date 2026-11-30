@@ -6,4 +6,6 @@ The project registry is `studio-registry/projects.json`. Review the official sou
 
 For a Studio profile, explicitly select two or three distinct reviewed projects in `selectedProjectIds`. Weave them into a short continuation of the studio introduction in `projectNarrative`. Use `[[project-id]]` once per selection to link its title to the official source. Describe what the studio did, with specific details and credit where relevant. Leave both fields unset until two projects are ready. The builder renders the studio overview and project prose as one paragraph on the existing profile URL.
 
+After the studio overview, use a short sentence that connects the practice to the projects. Ground it in an approach, material, or idea visible in the selected work.
+
 Validation checks the schema, studio references, unique project URLs, evidence dates, attribution and publication selection. Reviewers verify the underlying facts. A reviewed project may also inform Article or SIGNAL through their editorial workflows.

@@ -186,6 +186,8 @@ Use these exact statuses.
 - [x] Verify Preview commit `11d89f3`. GitHub Actions and Cloudflare Pages passed. Both Preview addresses served 19 entries across nine profiles with the expected credits, official links and production canonicals. All 19 project links returned HTTP 200. Three control profiles omitted Selected work, and the sitemap retained all 100 profile entries. Chromium verified the section at 320 and 1280 px.
 - [x] Return to the founder’s preferred paragraph format. Write the 19 project highlights as part of the nine existing introductions and link each title to its official source. Preserve the two-project minimum for future introductions.
 - [x] Verify paragraph Preview commit `2779fa4`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Both Preview addresses served the authored paragraphs with all 19 inline links and production canonicals. Three control profiles retained their existing introductions. Chromium verified the nine profiles at 320 and 1280 px. All 100 profile URLs remained in the sitemap.
+- [x] Write a studio-specific bridge between the overview and the projects in each of the nine profiles. Add this transition to the editorial guidance for future introductions.
+- [ ] Verify the revised transitions and project links in Preview.
 - [ ] Record profile-level indexing and impressions after production approval and release.
 
 ## Milestone · About credo
