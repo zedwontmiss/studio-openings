@@ -181,7 +181,7 @@ Use these exact statuses.
 - [x] Verify the 100-profile baseline on 30 November 2026. All 100 profiles appear in the live Studio index and sitemap. Google index coverage for this profile set requires separate Search Console data.
 - [x] Add one work example and official source link to three existing profiles per category: SOTANAKA, Synosys Design and Atelier LK; WOMBOT, LABSIXFIVE and Martha; EMISSION, studioTASU and Studio Vrij.
 - [x] Add four direct Studio profile links from the Industrial, Interior and Graphic discipline guides. The Motion and Culture guides already link to the other five profiles.
-- [ ] Verify the live Preview and share links for review.
+- [x] Verify Preview commit `44382d0`. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions, and Cloudflare Pages passed. The exact Preview served nine revised profiles with official links and production canonicals, all five linking guides, and all 100 profile sitemap entries. Chromium opened all nine from their guides and verified the source links and layout at 320 and 1280 px. Preview returned `noindex`.
 - [ ] Record profile-level indexing and impressions after production approval and release.
 
 ## Milestone · About credo
