@@ -191,6 +191,12 @@ Use these exact statuses.
 - [x] Release the owner-approved batch to production on 1 December 2026. Commit `39e8e6f` matched the tested release tree. Cloudflare Pages deployment `93bbefc7-d929-465f-8721-37fc8d9d3c40` succeeded. Live verification confirmed nine revised introductions, 19 project links, direct profile links and jobs buttons on five discipline guides, and all 100 profile sitemap entries. The profiles served HTTP 200 with self-canonicals and indexing allowed. Chromium checked all nine at 320 and 1280 px.
 - [ ] Record profile-level indexing and impressions after production approval and release.
 
+## Milestone · Studio directory growth to 106
+
+- [x] Check official identity, location, operating activity and launch dates for six new entries. Built Environment adds Office of Tangible Space and soft-geometry. Visual & Digital Design adds Order and PORTO ROCHA. Arts & Cultural Institutions adds The Perimeter and ICA San Francisco.
+- [x] Apply the two-project introduction standard to all six additions and to the existing Ark Forma and Antinomy Studio profiles. Record 16 new project citations in the registry. Add the six profiles to the Studio index, search data, sitemap and four existing city guides. Link Ark Forma from Industrial Design.
+- [ ] Verify the exact Preview and review the batch before production.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
