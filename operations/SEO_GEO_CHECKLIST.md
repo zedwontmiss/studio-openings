@@ -195,7 +195,8 @@ Use these exact statuses.
 
 - [x] Check official identity, location, operating activity and launch dates for six new entries. Built Environment adds Office of Tangible Space and soft-geometry. Visual & Digital Design adds Order and PORTO ROCHA. Arts & Cultural Institutions adds The Perimeter and ICA San Francisco.
 - [x] Apply the two-project introduction standard to all six additions and to the existing Ark Forma and Antinomy Studio profiles. Record 16 new project citations in the registry. Add the six profiles to the Studio index, search data, sitemap and four existing city guides. Link Ark Forma from Industrial Design.
-- [ ] Verify the exact Preview and review the batch before production.
+- [x] Verify Preview commit `c9ad78e`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Live checks found all 106 profiles in directory search and the sitemap, links from the existing city and discipline pages, and all 16 project links in the eight revised introductions. Each project link returned HTTP 200. Chromium checked phone and desktop layouts.
+- [ ] Production release after owner review.
 
 ## Milestone · About credo
 
