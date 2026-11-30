@@ -171,6 +171,8 @@ Use these exact statuses.
 - [x] Record the owner’s 30 November 2026 Search Console screenshots. The three-month Google Web Search report shows 91 impressions and one click. The all-known-pages indexing report, updated 27 November, shows 104 indexed and 629 excluded. The excluded rows contain 557 alternate canonical URLs, ten `noindex` URLs, one 404, one redirect, and 60 crawled but not indexed URLs.
 - [x] Identify the reported 404 as the previously withdrawn article. Recheck all four live URL variants and confirm the withdrawn slug is absent from the sitemap, Article index, and RSS feed. All 135 current sitemap URLs separately passed the 30 November HTTP and canonical audit.
 - [x] Compare all 60 URLs from the owner’s November Search Console export for Crawled – currently not indexed with the 135-URL live sitemap. Only IDEO, MoMA PS1 and Nxt Museum appear in the sitemap. All three served HTTP 200 with self-canonicals and indexing allowed. The 56 search variants returned the canonical Jobs, Studio or Article hub and are absent from the sitemap. The submission configuration endpoint served JSON with `noindex, nofollow` and is absent from the sitemap.
+- [x] Prepare sourced profile descriptions for the three canonical candidates in Preview. Use IDEO’s Apple mouse case study, MoMA PS1’s Greater New York 2026 exhibition, and Nxt Museum’s Show Me the Light event.
+- [ ] Verify the revised profiles in Preview.
 - [ ] Compare that baseline with the next 28-day period before expanding the pilot. Measure Bing visibility and actual site visits separately when reports are available.
 
 ## Milestone · About credo

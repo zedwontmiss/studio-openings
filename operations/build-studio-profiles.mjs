@@ -10,9 +10,15 @@ function renderProfile(s,template){
  const pills=renderTopicPills(ids.filter(id=>id!=='graphic-design'||!ids.includes('brand-design')));
  const url='https://s-o.app/studio/'+s.slug;
  const website=s.website||s.source.url;
+ const evidence=s.overviewSource;
+ if(evidence){
+  assert.equal(new URL(evidence.url).protocol,'https:');
+  assert.ok(typeof evidence.label==='string'&&evidence.label.trim());
+ }
+ const overviewLink=evidence?' <small><a href="'+esc(evidence.url)+'" rel="noopener noreferrer">'+esc(evidence.label)+' ↗</a></small>':'';
  const cityLinks=new Map(LOCAL_CITIES.map(c=>[c.id,'/'+c.slug]));
  const locations=s.offices.length?'<section class="studio-locations"><h2>Locations</h2><ul>'+s.offices.map(o=>'<li data-city-id="'+esc(o.cityId)+'">'+(cityLinks.has(o.cityId)?'<a href="'+esc(cityLinks.get(o.cityId))+'">'+esc(o.city)+' ↗</a>':'<span>'+esc(o.city)+'</span>')+'<span class="studio-location-meta"><small>'+esc(countries[o.country]||o.country)+'</small><a class="studio-map-link" href="'+esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([s.name,o.city,o.region,countries[o.country]||o.country].filter(Boolean).join(', ')))+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc('Search map for '+s.name+' in '+o.city)+'">map ↗</a></span></li>').join('')+'</ul></section>':'';
- const main='<main class="studio-public-profile"><a class="studio-back" href="/studio">studio / '+esc(s.summary)+'</a><h1>'+esc(s.name)+'</h1>'+pills+'<p class="studio-specialism">'+esc(s.summary)+'</p><a class="studio-website" href="'+esc(website)+'" rel="noopener noreferrer">'+esc(website.replace(/^https:\/\/(?:www\.)?/,'').replace(/\/$/,''))+' ↗</a><p class="studio-intro">'+esc(s.overview)+'</p>'+locations+'<section id="studio-associated-jobs" aria-label="Open positions" hidden></section><section class="studio-careers"><h2>Careers</h2><a href="'+esc(s.source.url)+'" rel="noopener noreferrer">Explore opportunities ↗</a></section><p class="studio-disclosure">Independent directory. <a href="/contact#studio-correction">Suggest an update</a>.</p></main>';
+ const main='<main class="studio-public-profile"><a class="studio-back" href="/studio">studio / '+esc(s.summary)+'</a><h1>'+esc(s.name)+'</h1>'+pills+'<p class="studio-specialism">'+esc(s.summary)+'</p><a class="studio-website" href="'+esc(website)+'" rel="noopener noreferrer">'+esc(website.replace(/^https:\/\/(?:www\.)?/,'').replace(/\/$/,''))+' ↗</a><p class="studio-intro">'+esc(s.overview)+overviewLink+'</p>'+locations+'<section id="studio-associated-jobs" aria-label="Open positions" hidden></section><section class="studio-careers"><h2>Careers</h2><a href="'+esc(s.source.url)+'" rel="noopener noreferrer">Explore opportunities ↗</a></section><p class="studio-disclosure">Independent directory. <a href="/contact#studio-correction">Suggest an update</a>.</p></main>';
  return template.replace(/@@(TITLE|DESCRIPTION|CANONICAL|MAIN)@@/g,(_,k)=>({TITLE:esc(s.name+' — Studio Openings'),DESCRIPTION:esc(s.overview),CANONICAL:url,MAIN:main})[k]);
 }
 const file=p=>new URL('../'+p,import.meta.url),read=p=>readFileSync(file(p),'utf8');
