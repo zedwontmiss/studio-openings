@@ -251,13 +251,14 @@
         "reviewStatus": "previously-reviewed-career-source"
       },
       "employerVerified": false,
-      "overview": "MoMA PS1 presents contemporary art in Long Island City, Queens. Its Greater New York 2026 exhibition brought together work by more than 50 artists from the New York City area.",
-      "overviewSource": {
-        "url": "https://www.momaps1.org/en/programs/702-greater-new-york-2026",
-        "label": "Greater New York 2026"
-      },
+      "overview": "MoMA PS1 presents contemporary art in Long Island City, Queens.",
       "jobQuery": "MoMA PS1",
-      "website": "https://www.momaps1.org/"
+      "website": "https://www.momaps1.org/",
+      "selectedProjectIds": [
+        "moma-ps1-greater-new-york-2026",
+        "moma-ps1-warm-up-2026"
+      ],
+      "projectNarrative": "Its programme gives emerging work room in the galleries and the courtyard. [[moma-ps1-greater-new-york-2026]] brought together work by more than 50 artists from the New York City area. The summer music series [[moma-ps1-warm-up-2026]] brought underground and emerging performers to the courtyard."
     },
     {
       "id": "ragged-edge",
@@ -775,13 +776,14 @@
         "reviewStatus": "independently-reviewed-directory-source"
       },
       "employerVerified": false,
-      "overview": "Design consultancy working across products, services and research. Its case studies include the mouse developed for Apple’s Lisa computer and later adapted for the first Macintosh.",
-      "overviewSource": {
-        "url": "https://www.ideo.com/case-study/creating-the-first-usable-mouse",
-        "label": "The Apple mouse case study"
-      },
+      "overview": "IDEO is a design consultancy working across products, services and research.",
       "jobQuery": "IDEO",
-      "website": "https://www.ideo.com/"
+      "website": "https://www.ideo.com/",
+      "selectedProjectIds": [
+        "ideo-apple-mouse",
+        "ideo-pillpack"
+      ],
+      "projectNarrative": "Some of its work starts with a routine that could be easier. For the [[ideo-apple-mouse]], it helped design the mouse for Apple’s Lisa, a design later adapted for the first Macintosh. With [[ideo-pillpack]], it worked on the experience of using a home-delivery pharmacy, from signing up online to using packets sorted by when the medication should be taken."
     },
     {
       "id": "giant-ant",
@@ -3079,14 +3081,15 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Founded in 2019, Nxt Museum presents immersive art in Amsterdam. In August 2026 it hosted Show Me the Light, a shared VR dance floor by Studio Vrij and Brass Rave Unit.",
-      "overviewSource": {
-        "url": "https://nxtmuseum.com/event/vr-silent-disco",
-        "label": "Show Me the Light"
-      },
+      "overview": "Founded in 2019, Nxt Museum presents immersive art in Amsterdam.",
       "jobQuery": "Nxt Museum",
       "website": "https://nxtmuseum.com/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "selectedProjectIds": [
+        "nxt-museum-still-processing",
+        "nxt-museum-show-me-the-light"
+      ],
+      "projectNarrative": "The programme moves between exhibitions about how we see and events that ask visitors to join in. In [[nxt-museum-still-processing]], seven large installations explored how people and machines process images. In August 2026, the museum hosted [[nxt-museum-show-me-the-light]], a shared VR dance floor by Studio Vrij and Brass Rave Unit."
     },
     {
       "id": "antinomy",
@@ -3578,6 +3581,43 @@
         "ica-san-francisco-this-burning-world",
         "ica-san-francisco-picnic-potluck"
       ]
+    },
+    {
+      "id": "house-of-leon",
+      "slug": "house-of-leon",
+      "name": "House of Leon",
+      "disciplines": [
+        "industrial",
+        "interior"
+      ],
+      "summary": "Furniture and interiors",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "US",
+          "region": "California",
+          "city": "Los Angeles",
+          "sourceUrl": "https://houseofleon.com/collections/showroom",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--california--los-angeles"
+        }
+      ],
+      "source": {
+        "url": "https://houseofleon.com/pages/our-story",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "House of Leon is a Los Angeles furniture design practice launched in October 2021 by twin brothers raised in the city.",
+      "jobQuery": "House of Leon",
+      "website": "https://houseofleon.com/",
+      "foundingYear": 2021,
+      "selectedProjectIds": [
+        "house-of-leon-milan",
+        "house-of-leon-ceramic-table"
+      ],
+      "projectNarrative": "The collections take cues from particular places and ways of making. The [[house-of-leon-milan]] draws on Milan’s postwar architecture and pairs warm finishes with industrial materials. For the [[house-of-leon-ceramic-table]], the founders spent two years developing a design inspired by the soft edges of a ceramic model."
     }
   ]
 }

@@ -811,6 +811,174 @@
           "claim": "Rupy C. Tut’s first public artwork, presented by ICA SF as part of its programme across San Francisco."
         }
       ]
+    },
+    {
+      "id": "moma-ps1-greater-new-york-2026",
+      "studioIds": [
+        "moma-ps1"
+      ],
+      "type": "canonical-project",
+      "title": "Greater New York 2026",
+      "summary": "A MoMA PS1 exhibition featuring more than 50 artists from the New York City area.",
+      "url": "https://www.momaps1.org/en/programs/702-greater-new-york-2026",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.momaps1.org/en/programs/702-greater-new-york-2026",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A MoMA PS1 exhibition featuring more than 50 artists from the New York City area."
+        }
+      ]
+    },
+    {
+      "id": "moma-ps1-warm-up-2026",
+      "studioIds": [
+        "moma-ps1"
+      ],
+      "type": "canonical-project",
+      "title": "Warm Up 2026",
+      "summary": "MoMA PS1’s summer music series brought emerging and underground performers to its Queens courtyard.",
+      "url": "https://www.momaps1.org/en/programs/800-warm-up-2026",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.momaps1.org/en/programs/800-warm-up-2026",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "MoMA PS1’s summer music series brought emerging and underground performers to its Queens courtyard."
+        }
+      ]
+    },
+    {
+      "id": "ideo-apple-mouse",
+      "studioIds": [
+        "ideo"
+      ],
+      "type": "canonical-project",
+      "title": "Apple mouse",
+      "summary": "IDEO worked on the mouse for Apple’s Lisa; the design was later adapted for the Macintosh.",
+      "url": "https://www.ideo.com/case-study/creating-the-first-usable-mouse",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.ideo.com/case-study/creating-the-first-usable-mouse",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "IDEO worked on the mouse for Apple’s Lisa; the design was later adapted for the Macintosh."
+        }
+      ]
+    },
+    {
+      "id": "ideo-pillpack",
+      "studioIds": [
+        "ideo"
+      ],
+      "type": "canonical-project",
+      "title": "PillPack",
+      "summary": "IDEO and PillPack developed the customer experience for a home-delivery pharmacy that sorts medication into packets by dose time.",
+      "url": "https://www.ideo.com/case-study/this-startup-revolutionized-an-industry-through-design",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.ideo.com/case-study/this-startup-revolutionized-an-industry-through-design",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "IDEO and PillPack developed the customer experience for a home-delivery pharmacy that sorts medication into packets by dose time."
+        }
+      ]
+    },
+    {
+      "id": "nxt-museum-still-processing",
+      "studioIds": [
+        "nxt-museum"
+      ],
+      "type": "canonical-project",
+      "title": "Still Processing",
+      "summary": "A group exhibition curated by Bogomir Doringer that used seven large-scale installations to explore image perception and processing.",
+      "url": "https://nxtmuseum.com/exhibition/still-processing",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://nxtmuseum.com/exhibition/still-processing",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A group exhibition curated by Bogomir Doringer that used seven large-scale installations to explore image perception and processing."
+        }
+      ]
+    },
+    {
+      "id": "nxt-museum-show-me-the-light",
+      "studioIds": [
+        "nxt-museum"
+      ],
+      "type": "canonical-project",
+      "title": "Show Me the Light",
+      "summary": "An August 2026 shared VR dance floor by Studio Vrij and Brass Rave Unit, hosted at Nxt Museum.",
+      "url": "https://nxtmuseum.com/event/vr-silent-disco",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://nxtmuseum.com/event/vr-silent-disco",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "An August 2026 shared VR dance floor by Studio Vrij and Brass Rave Unit, hosted at Nxt Museum."
+        }
+      ]
+    },
+    {
+      "id": "house-of-leon-milan",
+      "studioIds": [
+        "house-of-leon"
+      ],
+      "type": "canonical-project",
+      "title": "Milan Collection",
+      "summary": "A furniture collection drawing on Milan’s postwar architecture, with warm finishes and industrial materials.",
+      "url": "https://houseofleon.com/pages/milan-collection",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://houseofleon.com/pages/milan-collection",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A furniture collection drawing on Milan’s postwar architecture, with warm finishes and industrial materials."
+        }
+      ]
+    },
+    {
+      "id": "house-of-leon-ceramic-table",
+      "studioIds": [
+        "house-of-leon"
+      ],
+      "type": "canonical-project",
+      "title": "Ceramic Coffee Table",
+      "summary": "The co-founders developed the table over two years, using a ceramic model as a reference for its shape.",
+      "url": "https://houseofleon.com/pages/ceramic-coffee-table",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://houseofleon.com/pages/ceramic-coffee-table",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The co-founders developed the table over two years, using a ceramic model as a reference for its shape."
+        }
+      ]
     }
   ]
 }
