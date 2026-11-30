@@ -6,13 +6,20 @@ import {selectStudioProjects,validateStudioProjects} from '../lib/studio-project
 import {renderTopicPills,studioTopicIds} from './search-topic-pills.mjs';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 const countries={AU:'Australia',CA:'Canada',GB:'United Kingdom',IN:'India',US:'United States'};
-function renderSelectedWork(projects){
+function renderProjectNarrative(studio,projects){
+ const {projectNarrative}=studio;
+ assert.equal(projectNarrative!==undefined,projects.length>0,studio.id+': project prose and selection must go together');
  if(!projects.length)return '';
- const items=projects.map(project=>{
-  const year=project.year===undefined?'':' <small>'+esc(project.year)+'</small>';
-  return '<li><h3><a href="'+esc(project.url)+'" rel="noopener noreferrer">'+esc(project.title)+' ↗</a>'+year+'</h3><p>'+esc(project.summary)+'</p></li>';
- });
- return '<section class="studio-projects" aria-labelledby="selected-work"><h2 id="selected-work">Selected work</h2><ul>'+items.join('')+'</ul></section>';
+ assert.ok(typeof projectNarrative==='string'&&projectNarrative.trim(),studio.id+': project prose is required');
+ const parts=projectNarrative.trim().split(/\[\[([a-z0-9-]+)\]\]/);
+ const references=parts.filter((_,index)=>index%2===1);
+ const selected=new Map(projects.map(project=>[project.id,project]));
+ assert.deepEqual(references.sort(),[...selected.keys()].sort(),studio.id+': mention each selected project exactly once');
+ return ' '+parts.map((part,index)=>{
+  if(index%2===0)return esc(part);
+  const project=selected.get(part);
+  return '<a class="studio-project-link" href="'+esc(project.url)+'" rel="noopener noreferrer">'+esc(project.title)+'</a>';
+ }).join('');
 }
 function renderProfile(s,template,projects){
  const ids=studioTopicIds(s);
@@ -27,7 +34,7 @@ function renderProfile(s,template,projects){
  const overviewLink=evidence?' <small><a href="'+esc(evidence.url)+'" rel="noopener noreferrer">'+esc(evidence.label)+' ↗</a></small>':'';
  const cityLinks=new Map(LOCAL_CITIES.map(c=>[c.id,'/'+c.slug]));
  const locations=s.offices.length?'<section class="studio-locations"><h2>Locations</h2><ul>'+s.offices.map(o=>'<li data-city-id="'+esc(o.cityId)+'">'+(cityLinks.has(o.cityId)?'<a href="'+esc(cityLinks.get(o.cityId))+'">'+esc(o.city)+' ↗</a>':'<span>'+esc(o.city)+'</span>')+'<span class="studio-location-meta"><small>'+esc(countries[o.country]||o.country)+'</small><a class="studio-map-link" href="'+esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([s.name,o.city,o.region,countries[o.country]||o.country].filter(Boolean).join(', ')))+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc('Search map for '+s.name+' in '+o.city)+'">map ↗</a></span></li>').join('')+'</ul></section>':'';
- const main='<main class="studio-public-profile"><a class="studio-back" href="/studio">studio / '+esc(s.summary)+'</a><h1>'+esc(s.name)+'</h1>'+pills+'<p class="studio-specialism">'+esc(s.summary)+'</p><a class="studio-website" href="'+esc(website)+'" rel="noopener noreferrer">'+esc(website.replace(/^https:\/\/(?:www\.)?/,'').replace(/\/$/,''))+' ↗</a><p class="studio-intro">'+esc(s.overview)+overviewLink+'</p>'+renderSelectedWork(projects)+locations+'<section id="studio-associated-jobs" aria-label="Open positions" hidden></section><section class="studio-careers"><h2>Careers</h2><a href="'+esc(s.source.url)+'" rel="noopener noreferrer">Explore opportunities ↗</a></section><p class="studio-disclosure">Independent directory. <a href="/contact#studio-correction">Suggest an update</a>.</p></main>';
+ const main='<main class="studio-public-profile"><a class="studio-back" href="/studio">studio / '+esc(s.summary)+'</a><h1>'+esc(s.name)+'</h1>'+pills+'<p class="studio-specialism">'+esc(s.summary)+'</p><a class="studio-website" href="'+esc(website)+'" rel="noopener noreferrer">'+esc(website.replace(/^https:\/\/(?:www\.)?/,'').replace(/\/$/,''))+' ↗</a><p class="studio-intro">'+esc(s.overview)+overviewLink+renderProjectNarrative(s,projects)+'</p>'+locations+'<section id="studio-associated-jobs" aria-label="Open positions" hidden></section><section class="studio-careers"><h2>Careers</h2><a href="'+esc(s.source.url)+'" rel="noopener noreferrer">Explore opportunities ↗</a></section><p class="studio-disclosure">Independent directory. <a href="/contact#studio-correction">Suggest an update</a>.</p></main>';
  return template.replace(/@@(TITLE|DESCRIPTION|CANONICAL|MAIN)@@/g,(_,k)=>({TITLE:esc(s.name+' — Studio Openings'),DESCRIPTION:esc(s.overview),CANONICAL:url,MAIN:main})[k]);
 }
 const file=p=>new URL('../'+p,import.meta.url),read=p=>readFileSync(file(p),'utf8');

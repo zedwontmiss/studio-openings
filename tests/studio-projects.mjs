@@ -9,10 +9,11 @@ const projectsById=new Map(projects.map(project=>[project.id,project]));
 for(const studio of studios){
  const selected=selectStudioProjects(studio,projectsById);
  const html=readFileSync(new URL('../studio/'+studio.slug+'.html',import.meta.url),'utf8');
- assert.equal(html.includes('id="selected-work"'),selected.length>0,studio.id);
- for(const project of selected){
-  assert.ok(html.includes('href="'+project.url+'"'),project.id);
- }
+ const intro=html.match(/<p class="studio-intro">([^]*?)<\/p>/)?.[1];
+ assert.ok(intro,studio.id);
+ const sources=[...intro.matchAll(/<a class="studio-project-link" href="([^"]+)"/g)].map(match=>match[1]);
+ assert.deepEqual(sources.sort(),selected.map(project=>project.url).sort(),studio.id);
+ assert.ok(!intro.includes('[[')&&!html.includes('id="selected-work"'),studio.id);
 }
 
 const studio=studios.find(record=>record.id==='sotanaka');
