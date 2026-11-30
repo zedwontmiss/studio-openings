@@ -198,6 +198,13 @@ Use these exact statuses.
 - [x] Verify Preview commit `c9ad78e`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Live checks found all 106 profiles in directory search and the sitemap, links from the existing city and discipline pages, and all 16 project links in the eight revised introductions. Each project link returned HTTP 200. Chromium checked phone and desktop layouts.
 - [x] Release the approved 106-profile directory on 1 December 2026. Production commit `fd5d632` matched the tested release tree. Cloudflare Pages deployment `7886fa42-0d5e-4011-a9ae-38832716674e` succeeded. Verified the six new and two revised pages, all 16 project links, internal links from city and discipline guides, and all 106 profile URLs in production search and sitemap. All eight profiles served HTTP 200 with self-canonicals and indexing allowed. Chromium checked phone and desktop layouts.
 
+## Milestone · Weekly studio editorial pilot
+
+- [x] Verify Order’s approved two-project introduction on production and include it as the reference for the weekly checks.
+- [x] Schedule the weekly GPT-assisted research draft in Codex for Monday mornings. Drafts include candidate checks and sourced paragraphs for review. The existing studio compiler handles validation and page generation.
+- [x] Prepare the first batch. Add House of Leon to bring the directory to 107 and expand IDEO, MoMA PS1 and Nxt Museum to two projects each. Link House of Leon from the Los Angeles directory.
+- [ ] Verify the first batch in Preview.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
