@@ -251,7 +251,11 @@
         "reviewStatus": "previously-reviewed-career-source"
       },
       "employerVerified": false,
-      "overview": "A contemporary art institution in New York.",
+      "overview": "MoMA PS1 presents contemporary art in Long Island City, Queens. Its Greater New York 2026 exhibition brought together work by more than 50 artists from the New York City area.",
+      "overviewSource": {
+        "url": "https://www.momaps1.org/en/programs/702-greater-new-york-2026",
+        "label": "Greater New York 2026"
+      },
       "jobQuery": "MoMA PS1",
       "website": "https://www.momaps1.org/"
     },
@@ -771,7 +775,11 @@
         "reviewStatus": "independently-reviewed-directory-source"
       },
       "employerVerified": false,
-      "overview": "Design consultancy working across products, services and research.",
+      "overview": "Design consultancy working across products, services and research. Its case studies include the mouse developed for Apple’s Lisa computer and later adapted for the first Macintosh.",
+      "overviewSource": {
+        "url": "https://www.ideo.com/case-study/creating-the-first-usable-mouse",
+        "label": "The Apple mouse case study"
+      },
       "jobQuery": "IDEO",
       "website": "https://www.ideo.com/"
     },
@@ -3030,7 +3038,11 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Experimental art institution founded in 2019, focusing on immersive work at the intersection of art, sound and technology.",
+      "overview": "Founded in 2019, Nxt Museum presents immersive art in Amsterdam. In August 2026 it hosted Show Me the Light, a shared VR dance floor by Studio Vrij and Brass Rave Unit.",
+      "overviewSource": {
+        "url": "https://nxtmuseum.com/event/vr-silent-disco",
+        "label": "Show Me the Light"
+      },
       "jobQuery": "Nxt Museum",
       "website": "https://nxtmuseum.com/",
       "foundingYear": 2019
