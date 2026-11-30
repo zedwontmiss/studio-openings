@@ -2058,14 +2058,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Animation studio launched in 2023 by a directing duo working across independent shorts, music videos and games. The duo helped shape the visual style and story for Oddlark’s game NOIBS.",
-      "overviewSource": {
-        "url": "https://wombot.studio/noibs",
-        "label": "NOIBS"
-      },
+      "overview": "Animation studio launched in 2023 by a directing duo working across independent shorts, music videos and games.",
       "jobQuery": "WOMBOT",
       "website": "https://wombot.studio/",
-      "foundingYear": 2023
+      "foundingYear": 2023,
+      "selectedProjectIds": [
+        "wombot-odetari",
+        "wombot-noibs"
+      ]
     },
     {
       "id": "paramedia",
@@ -2125,14 +2125,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Montreal design practice founded in 2024, working across visual identity and art direction. Its portfolio includes the 2026 Printemps du MAC campaign for Montréal’s contemporary art museum.",
-      "overviewSource": {
-        "url": "https://www.frommartha.com/",
-        "label": "Printemps du MAC campaign"
-      },
+      "overview": "Montreal design practice founded in 2024, working across visual identity and art direction.",
       "jobQuery": "Martha",
       "website": "https://www.frommartha.com/",
-      "foundingYear": 2024
+      "foundingYear": 2024,
+      "selectedProjectIds": [
+        "martha-printemps-du-mac",
+        "martha-ada"
+      ]
     },
     {
       "id": "pandora-studio",
@@ -2287,14 +2287,15 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Independent Tokyo design studio established in 2020 by Soichiro Tanaka, producing furniture, lighting and objects. Uneri turns pruned branches from Tokyo’s street trees and fallen wood from its parks into furniture.",
-      "overviewSource": {
-        "url": "https://sotanaka.com/uneri",
-        "label": "Uneri"
-      },
+      "overview": "Independent Tokyo design studio established in 2020 by Soichiro Tanaka, producing furniture, lighting and objects.",
       "jobQuery": "SOTANAKA",
       "website": "https://sotanaka.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "sotanaka-uneri",
+        "sotanaka-curly",
+        "sotanaka-c-ya"
+      ]
     },
     {
       "id": "synosys-design",
@@ -2324,14 +2325,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Tokyo experimental design practice founded in 2019, working across spaces, branding and experiences. Its 2025 portfolio includes the design and management of RENGA, a Tokyo workplace.",
-      "overviewSource": {
-        "url": "https://synosys-design.com/projects",
-        "label": "RENGA workplace"
-      },
+      "overview": "Tokyo experimental design practice founded in 2019, working across spaces, branding and experiences.",
       "jobQuery": "Synosys Design",
       "website": "https://synosys-design.com/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "selectedProjectIds": [
+        "synosys-design-renga",
+        "synosys-design-shotoen"
+      ]
     },
     {
       "id": "labsixfive",
@@ -2360,14 +2361,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Singapore studio founded in 2019, working across illustration, graphic design and computer-generated imagery. For Puma’s Singapore flagship, it worked with A&C Atelier on interactive 3D pieces inspired by public housing and Singapore’s national flower.",
-      "overviewSource": {
-        "url": "https://www.labsixfive.com/puma-flagship",
-        "label": "Puma Singapore flagship"
-      },
+      "overview": "Singapore studio founded in 2019, working across illustration, graphic design and computer-generated imagery.",
       "jobQuery": "LABSIXFIVE",
       "website": "https://www.labsixfive.com/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "selectedProjectIds": [
+        "labsixfive-puma-flagship",
+        "labsixfive-jetstar"
+      ]
     },
     {
       "id": "neue-graphic",
@@ -2438,14 +2439,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Tokyo art studio founded in 2020 by Takahiro Matsuo, creating light-based installations and objects. Its work includes the 2025 Christmas installation on the atrium staircase at Omotesando Hills in Tokyo.",
-      "overviewSource": {
-        "url": "https://www.lucent-design.co.jp/en/artworks/omotesandohillsxmas_2025/",
-        "label": "Omotesando Hills installation"
-      },
+      "overview": "Tokyo art studio founded in 2020 by Takahiro Matsuo, creating light-based installations and objects.",
       "jobQuery": "EMISSION",
       "website": "https://www.lucent-design.co.jp/en/emission/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "emission-omotesando-hills",
+        "emission-aura-shenzhen"
+      ]
     },
     {
       "id": "kiq",
@@ -2664,14 +2665,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Design agency established in 2022, working across hospitality interiors, furniture and contemporary art production. In 2025 it collaborated with WKND Lab on the Pebble Sofa.",
-      "overviewSource": {
-        "url": "https://studiotasu.com/collaborations/939/",
-        "label": "The Pebble Sofa"
-      },
+      "overview": "Design agency established in 2022, working across hospitality interiors, furniture and contemporary art production.",
       "jobQuery": "studioTASU",
       "website": "https://studiotasu.com/",
-      "foundingYear": 2022
+      "foundingYear": 2022,
+      "selectedProjectIds": [
+        "studiotasu-pebble-sofa",
+        "studiotasu-bar-red"
+      ]
     },
     {
       "id": "niceworkshop",
@@ -3034,14 +3035,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Amsterdam creative technology practice founded in 2020, producing virtual and mixed-reality experiences. Its Tulip Mania VR prototype puts players inside a tulip bulb auction in seventeenth-century Amsterdam.",
-      "overviewSource": {
-        "url": "https://www.studio-vrij.com/en/projecten/entr-tulpenmanie",
-        "label": "Tulip Mania"
-      },
+      "overview": "Amsterdam creative technology practice founded in 2020, producing virtual and mixed-reality experiences.",
       "jobQuery": "Studio Vrij",
       "website": "https://www.studio-vrij.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "studio-vrij-tulip-mania",
+        "studio-vrij-chaos-in-the-lab"
+      ]
     },
     {
       "id": "nxt-museum",
@@ -3278,14 +3279,14 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Interdisciplinary design studio established in 2020, combining interiors, furniture, art curation and creative direction. The studio art-directed and styled Nordic Knots’ Park rug collection at its No. 43 gallery in London.",
-      "overviewSource": {
-        "url": "https://atelier-lk.com/NORDIC-KNOTS",
-        "label": "Nordic Knots project"
-      },
+      "overview": "Interdisciplinary design studio established in 2020, combining interiors, furniture, art curation and creative direction.",
       "jobQuery": "Atelier LK",
       "website": "https://atelier-lk.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "atelier-lk-nordic-knots",
+        "atelier-lk-frieze-new-york"
+      ]
     },
     {
       "id": "marie-jagd",
