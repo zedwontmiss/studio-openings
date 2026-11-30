@@ -475,6 +475,342 @@
         }
       ],
       "year": 2022
+    },
+    {
+      "id": "antinomy-i-d",
+      "studioIds": [
+        "antinomy"
+      ],
+      "type": "canonical-project",
+      "title": "i-D",
+      "summary": "A website relaunch and archive migration for the fashion publication, including more than 50,000 articles.",
+      "url": "https://www.antinomy.studio/project/i-d",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.antinomy.studio/project/i-d",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A website relaunch and archive migration for the fashion publication, including more than 50,000 articles."
+        }
+      ]
+    },
+    {
+      "id": "antinomy-new-land",
+      "studioIds": [
+        "antinomy"
+      ],
+      "type": "canonical-project",
+      "title": "New—Land",
+      "summary": "Brand and interactive design for a production company whose work spans commercials, music videos, documentaries and film.",
+      "url": "https://www.antinomy.studio/project/new-land",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.antinomy.studio/project/new-land",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Brand and interactive design for a production company whose work spans commercials, music videos, documentaries and film."
+        }
+      ]
+    },
+    {
+      "id": "ark-forma-craft-and-tool",
+      "studioIds": [
+        "ark-forma"
+      ],
+      "type": "canonical-project",
+      "title": "Craft and Tool",
+      "summary": "An Ark Forma exhibition of 19 works by emerging designers, artists and architects around craft and tools.",
+      "url": "https://arkforma.com/craft-and-tool-exhibition/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://arkforma.com/craft-and-tool-exhibition/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "An Ark Forma exhibition of 19 works by emerging designers, artists and architects around craft and tools."
+        }
+      ]
+    },
+    {
+      "id": "ark-forma-vraa",
+      "studioIds": [
+        "ark-forma"
+      ],
+      "type": "canonical-project",
+      "title": "Vraa Stool",
+      "summary": "A seat that draws on older Danish rural furniture and takes its name from a Danish word for corner.",
+      "url": "https://arkforma.com/vraa-stool/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://arkforma.com/vraa-stool/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A seat that draws on older Danish rural furniture and takes its name from a Danish word for corner."
+        }
+      ]
+    },
+    {
+      "id": "office-of-tangible-space-brooklyn-museum-cafe",
+      "studioIds": [
+        "office-of-tangible-space"
+      ],
+      "type": "canonical-project",
+      "title": "Brooklyn Museum Café",
+      "summary": "An interior inspired by the sociability of a Brooklyn stoop, with arrangements for different ways of sitting and gathering.",
+      "url": "https://tangible.space/spaces/brooklyn-museum-cafe",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://tangible.space/spaces/brooklyn-museum-cafe",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "An interior inspired by the sociability of a Brooklyn stoop, with arrangements for different ways of sitting and gathering."
+        }
+      ]
+    },
+    {
+      "id": "office-of-tangible-space-calico",
+      "studioIds": [
+        "office-of-tangible-space"
+      ],
+      "type": "canonical-project",
+      "title": "Calico Wallpaper Studio + Showroom",
+      "summary": "The design gives each room a different character through Calico’s wallpapers and a mix of contemporary and vintage furnishings.",
+      "url": "https://tangible.space/spaces/calico-wallpaper-studio-showroom",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://tangible.space/spaces/calico-wallpaper-studio-showroom",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The design gives each room a different character through Calico’s wallpapers and a mix of contemporary and vintage furnishings."
+        }
+      ]
+    },
+    {
+      "id": "soft-geometry-donut",
+      "studioIds": [
+        "soft-geometry"
+      ],
+      "type": "canonical-project",
+      "title": "Donut Coffee Table",
+      "summary": "A circular coffee table made from repurposed oak offcuts with a caramel glaze and a glass top.",
+      "url": "https://www.soft-geometry.com/collection/donut-coffee-table",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.soft-geometry.com/collection/donut-coffee-table",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A circular coffee table made from repurposed oak offcuts with a caramel glaze and a glass top."
+        }
+      ]
+    },
+    {
+      "id": "soft-geometry-elio",
+      "studioIds": [
+        "soft-geometry"
+      ],
+      "type": "canonical-project",
+      "title": "Elio Lamp",
+      "summary": "A sculptural table light from the practice’s Elio lighting series, documented in its small 2020 edition.",
+      "url": "https://www.soft-geometry.com/collection/elio-lamp-small",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.soft-geometry.com/collection/elio-lamp-small",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A sculptural table light from the practice’s Elio lighting series, documented in its small 2020 edition."
+        }
+      ]
+    },
+    {
+      "id": "order-herman-miller",
+      "studioIds": [
+        "order"
+      ],
+      "type": "canonical-project",
+      "title": "Herman Miller",
+      "summary": "Identity, motion and guidelines for the furniture company, informed by its history as an interior furnishings brand.",
+      "url": "https://order.design/project/herman-miller",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://order.design/project/herman-miller",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Identity, motion and guidelines for the furniture company, informed by its history as an interior furnishings brand."
+        }
+      ]
+    },
+    {
+      "id": "order-moma",
+      "studioIds": [
+        "order"
+      ],
+      "type": "canonical-project",
+      "title": "MoMA",
+      "summary": "A modular system for museum advertising, developed from an audit of brand assets and a move toward seasonal communication.",
+      "url": "https://order.design/project/moma",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://order.design/project/moma",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A modular system for museum advertising, developed from an audit of brand assets and a move toward seasonal communication."
+        }
+      ]
+    },
+    {
+      "id": "porto-rocha-moma-ps1",
+      "studioIds": [
+        "porto-rocha"
+      ],
+      "type": "canonical-project",
+      "title": "MoMA PS1",
+      "summary": "An identity and messaging system that accommodates the institution’s exhibitions, performances and public programmes.",
+      "url": "https://www.portorocha.com/moma-ps1",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.portorocha.com/moma-ps1",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "An identity and messaging system that accommodates the institution’s exhibitions, performances and public programmes."
+        }
+      ]
+    },
+    {
+      "id": "porto-rocha-netflix-tudum",
+      "studioIds": [
+        "porto-rocha"
+      ],
+      "type": "canonical-project",
+      "title": "Netflix Tudum",
+      "summary": "A hybrid book and magazine adapted from Netflix Brazil’s fan festival, with interviews, puzzles and other features.",
+      "url": "https://www.portorocha.com/netflix-tudum",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.portorocha.com/netflix-tudum",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A hybrid book and magazine adapted from Netflix Brazil’s fan festival, with interviews, puzzles and other features."
+        }
+      ]
+    },
+    {
+      "id": "the-perimeter-welcome",
+      "studioIds": [
+        "the-perimeter"
+      ],
+      "type": "canonical-project",
+      "title": "Welcome to The Perimeter",
+      "summary": "The inaugural 2018 exhibition brought together several media, with works drawn from the collection.",
+      "url": "https://www.theperimeter.co.uk/pages/welcome-to-the-perimeter",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.theperimeter.co.uk/pages/welcome-to-the-perimeter",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The inaugural 2018 exhibition brought together several media, with works drawn from the collection."
+        }
+      ]
+    },
+    {
+      "id": "the-perimeter-swimming-by-night",
+      "studioIds": [
+        "the-perimeter"
+      ],
+      "type": "canonical-project",
+      "title": "Swimming by Night",
+      "summary": "A solo exhibition bringing together several bodies of new and recent work by the sculptor Magali Reus.",
+      "url": "https://www.theperimeter.co.uk/pages/swimming-by-night",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.theperimeter.co.uk/pages/swimming-by-night",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A solo exhibition bringing together several bodies of new and recent work by the sculptor Magali Reus."
+        }
+      ]
+    },
+    {
+      "id": "ica-san-francisco-this-burning-world",
+      "studioIds": [
+        "ica-san-francisco"
+      ],
+      "type": "canonical-project",
+      "title": "THIS BURNING WORLD (2026)",
+      "summary": "A large-scale public installation adapting stills from the 2022 Jeffrey Gibson video work first commissioned by ICA SF.",
+      "url": "https://www.icasf.org/exhibitions/63-this-burning-world-2026",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.icasf.org/exhibitions/63-this-burning-world-2026",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "A large-scale public installation adapting stills from the 2022 Jeffrey Gibson video work first commissioned by ICA SF."
+        }
+      ]
+    },
+    {
+      "id": "ica-san-francisco-picnic-potluck",
+      "studioIds": [
+        "ica-san-francisco"
+      ],
+      "type": "canonical-project",
+      "title": "The Picnic Potluck",
+      "summary": "Rupy C. Tut’s first public artwork, presented by ICA SF as part of its programme across San Francisco.",
+      "url": "https://www.icasf.org/exhibitions/64-the-picnic-potluck",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.icasf.org/exhibitions/64-the-picnic-potluck",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Rupy C. Tut’s first public artwork, presented by ICA SF as part of its programme across San Francisco."
+        }
+      ]
     }
   ]
 }

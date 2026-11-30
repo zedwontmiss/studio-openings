@@ -3118,7 +3118,12 @@
       "overview": "Independent creative practice founded in 2019, working across contemporary brand experiences.",
       "jobQuery": "Antinomy Studio",
       "website": "https://www.antinomy.studio/",
-      "foundingYear": 2019
+      "foundingYear": 2019,
+      "projectNarrative": "Some of the work is about helping people find their way through a large body of material. The [[antinomy-i-d]] relaunch moved tens of thousands of articles into a new publishing system. For [[antinomy-new-land]], the studio designed a way to browse a production company’s work across advertising, music videos, documentaries and film.",
+      "selectedProjectIds": [
+        "antinomy-i-d",
+        "antinomy-new-land"
+      ]
     },
     {
       "id": "tadaima",
@@ -3184,7 +3189,12 @@
       "overview": "Independent practice founded in 2024 by two Royal Danish Academy graduates, working across exhibitions, interiors and furniture.",
       "jobQuery": "Ark Forma",
       "website": "https://arkforma.com/",
-      "foundingYear": 2024
+      "foundingYear": 2024,
+      "projectNarrative": "Tools and techniques are part of what the studio puts on show. Its [[ark-forma-craft-and-tool]] exhibition brought together 19 works by emerging designers, artists and architects. The [[ark-forma-vraa]] takes a different route into making by revisiting older Danish rural furniture.",
+      "selectedProjectIds": [
+        "ark-forma-craft-and-tool",
+        "ark-forma-vraa"
+      ]
     },
     {
       "id": "le-catnip-collective",
@@ -3328,6 +3338,246 @@
       "jobQuery": "Marie Jagd",
       "website": "https://mariejagd.dk/",
       "foundingYear": 2022
+    },
+    {
+      "id": "office-of-tangible-space",
+      "slug": "office-of-tangible-space",
+      "name": "Office of Tangible Space",
+      "disciplines": [
+        "architecture",
+        "interior"
+      ],
+      "summary": "Architecture, interiors and furniture",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "Brooklyn",
+          "sourceUrl": "https://tangible.space/studio",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--new-york--brooklyn"
+        },
+        {
+          "country": "US",
+          "region": "California",
+          "city": "San Francisco",
+          "sourceUrl": "https://tangible.space/studio",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--california--san-francisco"
+        }
+      ],
+      "source": {
+        "url": "https://tangible.space/studio",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Office of Tangible Space is a design practice in Brooklyn and San Francisco, founded by Michael Yarinsky and Kelley Perumbeti in 2018. Its work spans interiors, furniture and exhibitions.",
+      "jobQuery": "Office of Tangible Space",
+      "website": "https://tangible.space/",
+      "foundingYear": 2018,
+      "projectNarrative": "The team often designs around a simple question of how people will spend time together. In the [[office-of-tangible-space-brooklyn-museum-cafe]], it drew on the Brooklyn stoop to make room for different ways of sitting and meeting. At the [[office-of-tangible-space-calico]], it used wallpaper and a mix of new and vintage furnishings to give each room its own character.",
+      "selectedProjectIds": [
+        "office-of-tangible-space-brooklyn-museum-cafe",
+        "office-of-tangible-space-calico"
+      ]
+    },
+    {
+      "id": "soft-geometry",
+      "slug": "soft-geometry",
+      "name": "soft-geometry",
+      "disciplines": [
+        "industrial",
+        "interior"
+      ],
+      "summary": "Furniture, lighting and objects",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "US",
+          "region": "California",
+          "city": "Los Angeles",
+          "sourceUrl": "https://www.soft-geometry.com/about-us",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--california--los-angeles"
+        }
+      ],
+      "source": {
+        "url": "https://www.soft-geometry.com/about-us",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "soft-geometry is the Los Angeles design practice of Utharaa L. Zacharias and Palaash Chaudhary. The studio dates its founding to 2019 and works across lighting, furniture and objects.",
+      "jobQuery": "soft-geometry",
+      "website": "https://www.soft-geometry.com/",
+      "foundingYear": 2019,
+      "projectNarrative": "The duo explores softness even in pieces made from hard materials. The [[soft-geometry-donut]] turns salvaged hardwood offcuts into a thick swirl beneath glass. The [[soft-geometry-elio]] explores the same quality through the way a sculptural form holds light.",
+      "selectedProjectIds": [
+        "soft-geometry-donut",
+        "soft-geometry-elio"
+      ]
+    },
+    {
+      "id": "order",
+      "slug": "order",
+      "name": "Order",
+      "disciplines": [
+        "visual"
+      ],
+      "summary": "Graphic design, identity and typography",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "Brooklyn",
+          "sourceUrl": "https://order.design/ajax/info/",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--new-york--brooklyn"
+        }
+      ],
+      "source": {
+        "url": "https://order.design/ajax/info/",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Order is a Brooklyn graphic design studio founded in 2017 by Jesse Reed and Hamish Smyth. Its work spans visual identity, type, books and signage.",
+      "jobQuery": "Order",
+      "website": "https://order.design/",
+      "foundingYear": 2017,
+      "projectNarrative": "A recurring task is making an identity work across decades of existing material. For [[order-herman-miller]], Order made an identity system for a furniture company with a long design history. Its work with [[order-moma]] adapted the museum’s branding for seasonal communications through a modular layout system.",
+      "selectedProjectIds": [
+        "order-herman-miller",
+        "order-moma"
+      ]
+    },
+    {
+      "id": "porto-rocha",
+      "slug": "porto-rocha",
+      "name": "PORTO ROCHA",
+      "disciplines": [
+        "visual"
+      ],
+      "summary": "Brand strategy and graphic design",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "New York",
+          "sourceUrl": "https://www.portorocha.com/about",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--new-york--new-york"
+        },
+        {
+          "country": "GB",
+          "region": "England",
+          "city": "London",
+          "sourceUrl": "https://www.portorocha.com/about",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "gb--england--london"
+        }
+      ],
+      "source": {
+        "url": "https://www.portorocha.com/about",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "PORTO ROCHA is a design and strategy practice founded in 2019 by Leo Porto and Felipe Rocha. The agency has offices in New York and London and works across cultural and commercial identities.",
+      "jobQuery": "PORTO ROCHA",
+      "website": "https://www.portorocha.com/",
+      "foundingYear": 2019,
+      "projectNarrative": "Some of that work starts with an event or institution that needs to reach people in a new way. The [[porto-rocha-moma-ps1]] identity brings exhibitions, performances and public programmes into a shared graphic system. When Netflix Brazil needed a version of [[porto-rocha-netflix-tudum]] people could experience from home, the studio helped turn the fan festival into a print publication.",
+      "selectedProjectIds": [
+        "porto-rocha-moma-ps1",
+        "porto-rocha-netflix-tudum"
+      ]
+    },
+    {
+      "id": "the-perimeter",
+      "slug": "the-perimeter",
+      "name": "The Perimeter",
+      "disciplines": [
+        "culture",
+        "museum"
+      ],
+      "summary": "Contemporary art exhibitions",
+      "aliases": [],
+      "offices": [
+        {
+          "country": "GB",
+          "region": "England",
+          "city": "London",
+          "sourceUrl": "https://www.theperimeter.co.uk/pages/about-us",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "gb--england--london"
+        }
+      ],
+      "source": {
+        "url": "https://www.theperimeter.co.uk/pages/about-us",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "The Perimeter is a nonprofit contemporary art gallery in London that opened in 2018. Founded by Alexander V. Petalas, it puts on exhibitions drawn from its collection and beyond.",
+      "jobQuery": "The Perimeter",
+      "website": "https://www.theperimeter.co.uk/",
+      "foundingYear": 2018,
+      "projectNarrative": "The programme moves between groups of works and closer looks at a single artist. The gallery’s opening show, [[the-perimeter-welcome]], brought together work across several media. For [[the-perimeter-swimming-by-night]], it showed new and recent sculpture by Magali Reus.",
+      "selectedProjectIds": [
+        "the-perimeter-welcome",
+        "the-perimeter-swimming-by-night"
+      ]
+    },
+    {
+      "id": "ica-san-francisco",
+      "slug": "ica-san-francisco",
+      "name": "Institute of Contemporary Art San Francisco",
+      "disciplines": [
+        "culture",
+        "museum"
+      ],
+      "summary": "Contemporary art and public commissions",
+      "aliases": [
+        "ICA SF"
+      ],
+      "offices": [
+        {
+          "country": "US",
+          "region": "California",
+          "city": "San Francisco",
+          "sourceUrl": "https://www.icasf.org/vision/contact-us",
+          "reviewedOn": "2026-11-30",
+          "kind": "office",
+          "cityId": "us--california--san-francisco"
+        }
+      ],
+      "source": {
+        "url": "https://www.icasf.org/vision/contact-us",
+        "reviewedOn": "2026-11-30",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "The Institute of Contemporary Art San Francisco launched in October 2022. Known as ICA SF, it commissions and presents contemporary art at sites across San Francisco.",
+      "jobQuery": "Institute of Contemporary Art San Francisco",
+      "website": "https://www.icasf.org/",
+      "foundingYear": 2022,
+      "projectNarrative": "The city itself is part of the programme. For [[ica-san-francisco-this-burning-world]], Jeffrey Gibson adapted his 2022 commission into a public installation on a building façade. [[ica-san-francisco-picnic-potluck]] brought Rupy C. Tut’s work into the public realm for the first time.",
+      "selectedProjectIds": [
+        "ica-san-francisco-this-burning-world",
+        "ica-san-francisco-picnic-potluck"
+      ]
     }
   ]
 }
