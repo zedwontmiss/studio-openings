@@ -27,6 +27,454 @@
         }
       ],
       "year": 2026
+    },
+    {
+      "id": "wombot-odetari",
+      "studioIds": [
+        "wombot"
+      ],
+      "type": "canonical-project",
+      "title": "Odetari visualizers",
+      "summary": "The studio made a series of 2D and 3D animations that play like levels from different video games.",
+      "url": "https://wombot.studio/odetari",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://wombot.studio/odetari",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "WOMBOT describes the visualizers and their mix of 2D and 3D techniques."
+        }
+      ]
+    },
+    {
+      "id": "wombot-noibs",
+      "studioIds": [
+        "wombot"
+      ],
+      "type": "canonical-project",
+      "title": "NOIBS",
+      "summary": "WOMBOT helped develop the look and story of Oddlark’s game about building creatures to compete for a panel of judges.",
+      "url": "https://wombot.studio/noibs",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://wombot.studio/noibs",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "WOMBOT credits Oddlark as the developer and describes its own art and narrative direction."
+        }
+      ]
+    },
+    {
+      "id": "martha-printemps-du-mac",
+      "studioIds": [
+        "martha"
+      ],
+      "type": "canonical-project",
+      "title": "Les Printemps du MAC",
+      "summary": "Martha helped create the campaign for Carpe Noctem, the 2026 fundraising event for Montréal’s Musée d’art contemporain.",
+      "url": "https://www.newswire.ca/news-releases/les-printemps-du-mac-2026-presented-by-bonlook-raises-over-415-000-to-support-emerging-artists-895101261.html",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.newswire.ca/news-releases/les-printemps-du-mac-2026-presented-by-bonlook-raises-over-415-000-to-support-emerging-artists-895101261.html",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The museum names Martha as a creative partner, and Martha lists the 2026 campaign in its portfolio."
+        },
+        {
+          "url": "https://www.frommartha.com/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Martha lists Printemps du MAC 2026 as a campaign in its portfolio."
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "id": "martha-ada",
+      "studioIds": [
+        "martha"
+      ],
+      "type": "canonical-project",
+      "title": "Ada",
+      "summary": "Martha refreshed the brand identity for Ada, a company that makes customer service software.",
+      "url": "https://www.frommartha.com/",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.frommartha.com/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio’s official portfolio lists the Ada brand identity refresh and shows campaign imagery."
+        },
+        {
+          "url": "https://www.itsnicethat.com/articles/martha-graphic-design-discover-101125",
+          "kind": "independent",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio interview identifies Ada as a software company and credits Martha with its brand identity."
+        }
+      ]
+    },
+    {
+      "id": "sotanaka-uneri",
+      "studioIds": [
+        "sotanaka"
+      ],
+      "type": "canonical-project",
+      "title": "Uneri",
+      "summary": "A furniture collection that uses branches pruned from Tokyo street trees and fallen wood collected in local parks.",
+      "url": "https://sotanaka.com/uneri",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://sotanaka.com/uneri",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "SOTANAKA describes the collection, materials and their local provenance."
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "id": "sotanaka-curly",
+      "studioIds": [
+        "sotanaka"
+      ],
+      "type": "canonical-project",
+      "title": "Curly",
+      "summary": "A table lamp whose paper shade keeps the curl it picked up in storage, held in place by a few fittings on an aluminum base.",
+      "url": "https://sotanaka.com/curly",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://sotanaka.com/curly",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio documents the paper shade, its curvature, and the aluminum base."
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "id": "sotanaka-c-ya",
+      "studioIds": [
+        "sotanaka"
+      ],
+      "type": "canonical-project",
+      "title": "C ya",
+      "summary": "A mirror in copper and concrete that takes its shape from the convex mirrors familiar along Japanese roads.",
+      "url": "https://sotanaka.com/cya",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://sotanaka.com/cya",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio identifies the source of the form and records the materials."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "synosys-design-renga",
+      "studioIds": [
+        "synosys-design"
+      ],
+      "type": "canonical-project",
+      "title": "RENGA workplace",
+      "summary": "Synosys handled design and project management for a workplace in Tokyo.",
+      "url": "https://synosys-design.com/projects",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://synosys-design.com/projects",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The official project list credits Synosys for design and management and dates the Tokyo workplace to 2025."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "synosys-design-shotoen",
+      "studioIds": [
+        "synosys-design"
+      ],
+      "type": "canonical-project",
+      "title": "SHOTOEN",
+      "summary": "The studio led project and design direction for a wood-fired restaurant in Yamagata with a long history as a gathering place.",
+      "url": "https://shotoen.jp/en/story-team-english/",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://shotoen.jp/en/story-team-english/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The restaurant names two Synosys team members as project director and design director and describes the site history."
+        }
+      ]
+    },
+    {
+      "id": "labsixfive-puma-flagship",
+      "studioIds": [
+        "labsixfive"
+      ],
+      "type": "canonical-project",
+      "title": "Puma Singapore flagship",
+      "summary": "Working with A&C Atelier, LABSIXFIVE made two interactive 3D pieces inspired by Singapore’s public housing and national flower.",
+      "url": "https://www.labsixfive.com/puma-flagship",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.labsixfive.com/puma-flagship",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The project page credits A&C Atelier and lists both references for the work."
+        }
+      ]
+    },
+    {
+      "id": "labsixfive-jetstar",
+      "studioIds": [
+        "labsixfive"
+      ],
+      "type": "canonical-project",
+      "title": "Jetstar 3D Campaign",
+      "summary": "The studio made interactive illustrations for a Jetstar Asia campaign that ran across five Singapore train stations.",
+      "url": "https://www.labsixfive.com/jetstar-3d-campaign",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.labsixfive.com/jetstar-3d-campaign",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio credits Jetstar Asia as client and specifies the number and location of stations."
+        }
+      ]
+    },
+    {
+      "id": "emission-omotesando-hills",
+      "studioIds": [
+        "emission"
+      ],
+      "type": "canonical-project",
+      "title": "Prism Tree at Omotesando Hills",
+      "summary": "A ten-metre tree made of optical prisms stood on the Tokyo atrium staircase, with moving lights programmed to music.",
+      "url": "https://www.lucent-design.co.jp/en/artworks/omotesandohillsxmas_2025/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.lucent-design.co.jp/en/artworks/omotesandohillsxmas_2025/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "LUCENT documents the tree and kinetic lights; EMISSION includes the installation in its official project list."
+        },
+        {
+          "url": "https://www.lucent-design.co.jp/en/emission/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "EMISSION’s portfolio identifies the 2025 Omotesando Hills installation as part of its work."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "emission-aura-shenzhen",
+      "studioIds": [
+        "emission"
+      ],
+      "type": "canonical-project",
+      "title": "AURA",
+      "summary": "A permanent chandelier in the Mandarin Oriental Shenzhen lobby takes its layered form from salt crystals.",
+      "url": "https://www.lucent-design.co.jp/en/artworks/aura_mandarin-oriental-shenzhen/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.lucent-design.co.jp/en/artworks/aura_mandarin-oriental-shenzhen/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "LUCENT documents the chandelier, and EMISSION includes it in its official project list."
+        },
+        {
+          "url": "https://www.lucent-design.co.jp/en/emission/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "EMISSION’s portfolio lists AURA for Mandarin Oriental Shenzhen."
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "id": "studiotasu-pebble-sofa",
+      "studioIds": [
+        "studiotasu"
+      ],
+      "type": "canonical-project",
+      "title": "Pebble Sofa",
+      "summary": "WKND Lab designed the sofa, while studioTASU guided the textile development and production in Japan.",
+      "url": "https://wknd-lab.com/pebble-sofa/",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://wknd-lab.com/pebble-sofa/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The collaborator’s case study distinguishes WKND Lab’s furniture design from studioTASU’s textile and production direction."
+        },
+        {
+          "url": "https://studiotasu.com/collaborations/939/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "studioTASU’s portfolio dates the Pebble Sofa collaboration with WKND Lab to 2025."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "studiotasu-bar-red",
+      "studioIds": [
+        "studiotasu"
+      ],
+      "type": "canonical-project",
+      "title": "BAR RED",
+      "summary": "A bar interior for the seven x seven hotel in Ishigaki, part of the studio’s hospitality work.",
+      "url": "https://studiotasu.com/projects/58/",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://studiotasu.com/projects/58/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "StudioTASU lists and illustrates the bar in its 2024 portfolio; the hotel project is on Ishigaki."
+        },
+        {
+          "url": "https://sevenxseven.com/ishigaki/restaurant-bar/red/",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The hotel’s official Bar Red page identifies the property as seven x seven Ishigaki."
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "id": "studio-vrij-tulip-mania",
+      "studioIds": [
+        "studio-vrij"
+      ],
+      "type": "canonical-project",
+      "title": "Tulip Mania",
+      "summary": "A multiplayer VR prototype where two players visit a seventeenth-century Amsterdam inn and take part in a tulip bulb auction.",
+      "url": "https://www.studio-vrij.com/en/projecten/entr-tulpenmanie",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.studio-vrij.com/en/projecten/entr-tulpenmanie",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Studio Vrij describes the first prototype, the two-player format and the 2025 presentations."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "studio-vrij-chaos-in-the-lab",
+      "studioIds": [
+        "studio-vrij"
+      ],
+      "type": "canonical-project",
+      "title": "Chaos in the Lab",
+      "summary": "Made with BNNVARA for Cinekid Festival, this extended-reality installation lets children experiment with ways to put out a simulated fire.",
+      "url": "https://www.studio-vrij.com/en/projecten/xr-proefkonijnen-chaos-in-the-lab",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.studio-vrij.com/en/projecten/xr-proefkonijnen-chaos-in-the-lab",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The studio lists BNNVARA as collaborator and records the 2025 installation at Cinekid Festival’s Medialab."
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "id": "atelier-lk-nordic-knots",
+      "studioIds": [
+        "atelier-lk"
+      ],
+      "type": "canonical-project",
+      "title": "Nordic Knots Park Collection",
+      "summary": "Atelier LK styled and art-directed the rug collection alongside vintage furniture and contemporary art at its No. 43 gallery in London.",
+      "url": "https://atelier-lk.com/NORDIC-KNOTS",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://atelier-lk.com/NORDIC-KNOTS",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "The case study credits Atelier LK with styling and art direction at the London gallery."
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "id": "atelier-lk-frieze-new-york",
+      "studioIds": [
+        "atelier-lk"
+      ],
+      "type": "canonical-project",
+      "title": "MATCHESFASHION at Frieze New York",
+      "summary": "The studio curated art, contemporary design and twentieth-century furniture for a townhouse takeover during Frieze Week.",
+      "url": "https://atelier-lk.com/MATCHESFASHION-x-FRIEZE",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://atelier-lk.com/MATCHESFASHION-x-FRIEZE",
+          "kind": "official",
+          "reviewedOn": "2026-11-30",
+          "claim": "Atelier LK describes its curatorial role and the site of the New York collaboration."
+        }
+      ],
+      "year": 2022
     }
   ]
 }

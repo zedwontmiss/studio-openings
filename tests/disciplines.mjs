@@ -12,7 +12,7 @@ const {onRequestGet:handler}=await import('../functions/disciplines/[slug].js');
 
 assert.equal(DISCIPLINE_SLUGS.length,10);
 const topics=searchTopics.create();
-assert.deepEqual(Object.keys(DISCIPLINE_GUIDES).sort(),['culture','motion']);
+assert.deepEqual(Object.keys(DISCIPLINE_GUIDES).sort(),['culture','industrial','interior','motion','visual']);
 const home=readFileSync('index.html','utf8');
 const app=readFileSync('assets/app.js','utf8');
 const sitemap=await (await renderSitemap({env:{}})).text();
@@ -35,25 +35,26 @@ for(const slug of DISCIPLINE_SLUGS){
   assert.ok(html.includes('href="/?q='+encodeURIComponent(query)+'#jobs"'));
   assert.ok(!html.includes('"@type":"JobPosting"'),'editorial pages are not vacancy pages');
   const guide=DISCIPLINE_GUIDES[slug];
+  const description=html.match(/<meta name="description" content="([^"]+)">/)?.[1];
+  assert.equal(description,guide?.description||listing.intro.split('. ')[0]+'.',slug+' uses a complete description');
+  assert.ok(html.includes('property="og:description" content="'+description+'"'));
+  assert.equal(html.includes('<h2>Explore these practices</h2>'),Boolean(guide?.studios?.length));
+  assert.equal(html.includes('<h2>Related reading</h2>'),Boolean(guide?.articles?.length));
   if(guide){
-    assert.ok(html.includes('name="description" content="'+guide.description+'"'));
-    for(const section of guide.sections){
+    for(const section of guide.sections||[]){
       assert.ok(html.includes('<h2>'+section.title+'</h2>'),section.title);
       assert.ok(html.includes(section.text),section.title);
     }
-    for(const [resources,allowedPaths] of [[guide.studios,STUDIO_PATHS],[guide.articles,ARTICLE_PATHS]]){
+    for(const [resources,allowedPaths] of [[guide.studios,STUDIO_PATHS],[guide.articles||[],ARTICLE_PATHS]]){
       for(const {path} of resources){
         assert.ok(allowedPaths.includes(path),path+' must point to a published page');
         assert.ok(html.includes('href="'+path+'"'),path+' must appear in the reader guide');
       }
     }
-    const reciprocalArticle=readFileSync(guide.articles[0].path.slice(1)+'.html','utf8');
-    assert.ok(reciprocalArticle.includes('href="/disciplines/'+slug+'"'));
-  }else{
-    assert.ok(!html.includes('<h2>Explore these practices</h2>'));
-    const description=html.match(/<meta name="description" content="([^"]+)">/)?.[1];
-    assert.equal(description,listing.intro.split('. ')[0]+'.',slug+' uses the complete lead sentence');
-    assert.ok(html.includes('property="og:description" content="'+description+'"'));
+    if(guide.articles?.length){
+      const reciprocalArticle=readFileSync(guide.articles[0].path.slice(1)+'.html','utf8');
+      assert.ok(reciprocalArticle.includes('href="/disciplines/'+slug+'"'));
+    }
   }
 }
 const missing=await handler({params:{slug:'unknown'},request:{url:'https://s-o.app/disciplines/unknown'}});
