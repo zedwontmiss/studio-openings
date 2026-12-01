@@ -986,6 +986,235 @@
           "claim": "The co-founders developed the table over two years, using a ceramic model as a reference for its shape."
         }
       ]
+    },
+    {
+      "id": "ashlyn-fw26",
+      "studioIds": [
+        "ashlyn"
+      ],
+      "type": "original-product",
+      "title": "Fall/Winter 2026",
+      "summary": "ASHLYN’s Fall/Winter 2026 collection includes the Willa skirt, with asymmetric draping in speckled tweed.",
+      "url": "https://ashlynnewyork.com/collections/fall-winter-2026",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ashlynnewyork.com/collections/fall-winter-2026",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "ASHLYN’s Fall/Winter 2026 collection includes the Willa skirt, with asymmetric draping in speckled tweed."
+        }
+      ]
+    },
+    {
+      "id": "ashlyn-ss27",
+      "studioIds": [
+        "ashlyn"
+      ],
+      "type": "original-product",
+      "title": "Spring/Summer 2027",
+      "summary": "Ashlynn Park presented the Spring/Summer 2027 collection in New York, starting with a square of cloth and folding, cutting and joining it to shape volume.",
+      "url": "https://ashlynnewyork.com/pages/ss27",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ashlynnewyork.com/pages/ss27",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Ashlynn Park presented the Spring/Summer 2027 collection in New York, starting with a square of cloth and folding, cutting and joining it to shape volume."
+        }
+      ]
+    },
+    {
+      "id": "mighty-fine-the-renatural",
+      "studioIds": [
+        "mighty-fine"
+      ],
+      "type": "canonical-project",
+      "title": "The Renatural",
+      "summary": "Mighty Fine led creative direction and production on the Wig Fix relaunch, testing how to show the edge of the clear silicone and matching imagery to the physical shade samples.",
+      "url": "https://mightyfinestudio.com/work/the-renatural/",
+      "relationship": "commissioned",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://mightyfinestudio.com/work/the-renatural/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Mighty Fine led creative direction and production on the Wig Fix relaunch, testing how to show the edge of the clear silicone and matching imagery to the physical shade samples."
+        }
+      ]
+    },
+    {
+      "id": "mighty-fine-voza",
+      "studioIds": [
+        "mighty-fine"
+      ],
+      "type": "canonical-project",
+      "title": "VOZA",
+      "summary": "Mighty Fine designed VOZA’s identity and packaging, including a slashed V wordmark and a palette with chartreuse.",
+      "url": "https://mightyfinestudio.com/work/voza/",
+      "relationship": "commissioned",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://mightyfinestudio.com/work/voza/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Mighty Fine designed VOZA’s identity and packaging, including a slashed V wordmark and a palette with chartreuse."
+        }
+      ]
+    },
+    {
+      "id": "goose-byte-sponge-break",
+      "studioIds": [
+        "goose-byte"
+      ],
+      "type": "original-product",
+      "title": "Sponge Break",
+      "summary": "Goose Byte’s Sponge Break puts up to four players on a shared raft with drop-in co-op and proximity voice chat.",
+      "url": "https://store.steampowered.com/app/2657560/Sponge_Break/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://store.steampowered.com/app/2657560/Sponge_Break/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The developer listing credits Goose Byte and publisher Balor Games for this four-player rafting game, released in July 2026."
+        },
+        {
+          "url": "https://goosebyte.games/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Goose Byte’s Sponge Break puts up to four players on a shared raft with drop-in co-op and proximity voice chat."
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "id": "goose-byte-the-signal",
+      "studioIds": [
+        "goose-byte"
+      ],
+      "type": "original-product",
+      "title": "The Signal: Stranded on Sirenis",
+      "summary": "The developer listing credits Goose Byte for a survival-crafting game about scavenging and exploring the ruins of an alien planet.",
+      "url": "https://store.steampowered.com/app/1830110/THE_SIGNAL_Stranded_on_Sirenis/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://store.steampowered.com/app/1830110/THE_SIGNAL_Stranded_on_Sirenis/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The developer listing credits Goose Byte for a survival-crafting game about scavenging and exploring the ruins of an alien planet."
+        },
+        {
+          "url": "https://goosebyte.games/home-3/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Goose Byte describes a survival-crafting game about a crash landing and exploration on a sentient planet."
+        }
+      ]
+    },
+    {
+      "id": "raised-media-acoes",
+      "studioIds": [
+        "raised-media"
+      ],
+      "type": "canonical-project",
+      "title": "ACOES documentary",
+      "summary": "Raised Media filmed a six-minute documentary and made a photo story in Tegucigalpa in October 2024, working with ACOES and FICFF’s Stitching Dreams programme.",
+      "url": "https://www.raisedmediaco.com/work/acoes-honduras-documentary",
+      "relationship": "commissioned",
+      "year": 2024,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.raisedmediaco.com/work/acoes-honduras-documentary",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Raised Media filmed a six-minute documentary and made a photo story in Tegucigalpa in October 2024, working with ACOES and FICFF’s Stitching Dreams programme."
+        }
+      ]
+    },
+    {
+      "id": "raised-media-blue-note",
+      "studioIds": [
+        "raised-media"
+      ],
+      "type": "canonical-project",
+      "title": "Blue Note Jazz Festival",
+      "summary": "Raised Media provided video and photography across multiple festival stages, interviewed musicians and delivered social cuts during the festival.",
+      "url": "https://www.raisedmediaco.com/work/blue-note-jazz-festival",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.raisedmediaco.com/work/blue-note-jazz-festival",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Raised Media provided video and photography across multiple festival stages, interviewed musicians and delivered social cuts during the festival."
+        }
+      ]
+    },
+    {
+      "id": "ordinary-folk-procreate-dreams",
+      "studioIds": [
+        "ordinary-folk"
+      ],
+      "type": "canonical-project",
+      "title": "Procreate: Dreams",
+      "summary": "Ordinary Folk’s seventeen-second character animation for Procreate Dreams depicts the frustrations and breakthrough of making something.",
+      "url": "https://www.ordinaryfolk.co/project/procreate-dreams",
+      "relationship": "commissioned",
+      "year": 2023,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.ordinaryfolk.co/project/procreate-dreams",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Ordinary Folk’s seventeen-second character animation for Procreate Dreams depicts the frustrations and breakthrough of making something."
+        }
+      ]
+    },
+    {
+      "id": "ordinary-folk-distance",
+      "studioIds": [
+        "ordinary-folk"
+      ],
+      "type": "canonical-project",
+      "title": "Distance",
+      "summary": "Ordinary Folk’s 2026 short adapts a story by Nate DiMeo about Samuel Morse’s life as a painter and path to the telegraph.",
+      "url": "https://www.ordinaryfolk.co/project/distance",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.ordinaryfolk.co/project/distance",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Ordinary Folk’s 2026 short adapts a story by Nate DiMeo about Samuel Morse’s life as a painter and path to the telegraph."
+        }
+      ]
     }
   ]
 }

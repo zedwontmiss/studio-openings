@@ -1329,7 +1329,12 @@
       "employerVerified": false,
       "overview": "Vancouver studio producing motion design and animation.",
       "jobQuery": "Ordinary Folk",
-      "website": "https://www.ordinaryfolk.co/"
+      "website": "https://www.ordinaryfolk.co/",
+      "selectedProjectIds": [
+        "ordinary-folk-procreate-dreams",
+        "ordinary-folk-distance"
+      ],
+      "projectNarrative": "The studio uses movement to give an idea a physical shape. [[ordinary-folk-procreate-dreams]] puts a character through the frustrations of making something in a seventeen-second film for the animation app. [[ordinary-folk-distance]] turns an episode of Nate DiMeo’s The Memory Palace into an animated short about Samuel Morse’s years as a painter and his path to the telegraph."
     },
     {
       "id": "field-io",
@@ -2001,7 +2006,12 @@
       "overview": "Independent creative studio established in 2025, working across identity, campaigns and brand experiences.",
       "jobQuery": "Mighty Fine",
       "website": "https://mightyfinestudio.com/",
-      "foundingYear": 2025
+      "foundingYear": 2025,
+      "selectedProjectIds": [
+        "mighty-fine-the-renatural",
+        "mighty-fine-voza"
+      ],
+      "projectNarrative": "The studio’s case studies often turn on a small visual decision. For [[mighty-fine-the-renatural]], the team tested how to light the edge of a clear silicone wig grip before shooting it on six models. For [[mighty-fine-voza]], a slashed V and a sharp hit of chartreuse carried the protein pudding’s identity onto its packaging."
     },
     {
       "id": "ordinal",
@@ -2549,7 +2559,12 @@
       "overview": "Independent fashion label established in 2020, exploring modern tailoring and craftsmanship.",
       "jobQuery": "ASHLYN",
       "website": "https://ashlynnewyork.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "ashlyn-fw26",
+        "ashlyn-ss27"
+      ],
+      "projectNarrative": "The cut is often the first detail you notice. In [[ashlyn-fw26]], the Willa skirt folds speckled tweed into an asymmetric drape. For [[ashlyn-ss27]], Ashlynn Park began with a square of cloth and tested how folds, cuts and seams could turn that flat shape into volume around the body."
     },
     {
       "id": "goose-byte",
@@ -2581,7 +2596,12 @@
       "overview": "Game development studio founded in 2021 and independent since 2023, creating accessible solo and cooperative games.",
       "jobQuery": "Goose Byte",
       "website": "https://goosebyte.games/",
-      "foundingYear": 2021
+      "foundingYear": 2021,
+      "selectedProjectIds": [
+        "goose-byte-sponge-break",
+        "goose-byte-the-signal"
+      ],
+      "projectNarrative": "Goose Byte builds games around awkward places to land. In [[goose-byte-sponge-break]], up to four players try to steer the same fragile raft through rapids. [[goose-byte-the-signal]] puts the player on an alien planet, where salvaging supplies and exploring ruins are part of finding a way to survive."
     },
     {
       "id": "quint-studio",
@@ -2902,7 +2922,12 @@
       "overview": "Independent New York production practice founded in 2020, working across photography and video.",
       "jobQuery": "Raised Media Co.",
       "website": "https://www.raisedmediaco.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "raised-media-acoes",
+        "raised-media-blue-note"
+      ],
+      "projectNarrative": "The crew works on location, where the pace of the subject shapes the shoot. In Tegucigalpa, it made the six-minute [[raised-media-acoes]] and a photo story about ACOES’s education work for FICFF’s Stitching Dreams programme. At the [[raised-media-blue-note]], it followed overlapping sets across multiple stages, filmed artist interviews and edited clips for release that day."
     },
     {
       "id": "studio-and",
