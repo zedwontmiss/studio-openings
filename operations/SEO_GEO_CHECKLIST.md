@@ -245,7 +245,7 @@ Use these exact statuses.
 
 - [x] Draft two officially sourced projects per profile. Built Environment covers Studio Yann Gandon and Holst. Visual & Digital Design covers OGV Studio and Neue Graphic. Arts & Cultural Institutions covers the Whitney Museum of American Art and Victoria and Albert Museum.
 - [x] Verify [Preview](https://77237955.studio-openings.pages.dev/studio/studio-yann-gandon) commit `21d2c13` on 1 December 2026. All 83 suites, 140 syntax checks, GitHub Actions and Cloudflare Pages passed. All 12 official project links returned HTTP 200. Live checks verified 38 project paragraphs and sitemap parity across 142 URLs. Chromium verified the six revised paragraphs with bold links at 320 and 1280 px.
-- [ ] Production release after owner review.
+- [x] Release all six approved profiles on 1 December 2026. Production commit `841993a` passed Cloudflare Pages deployment `0dfe7de9-8471-4b35-bc71-7ee70450effe`. All 83 suites and 140 syntax checks passed on the release tree. Live checks verified the reviewed paragraphs, 12 official project links, layouts at 320 and 1280 px, 38 profiles with project paragraphs, and all 142 sitemap URLs.
 
 ## Milestone · About credo
 
