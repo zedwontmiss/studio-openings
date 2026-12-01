@@ -1478,6 +1478,268 @@
           "claim": "Moment Factory developed a 1.5-kilometre night walk in Bouctouche with local artists, musicians and writers, drawing on Acadian culture."
         }
       ]
+    },
+    {
+      "id": "gandon-shift-stool",
+      "studioIds": [
+        "studio-yann-gandon"
+      ],
+      "type": "original-product",
+      "title": "Shift Stool",
+      "summary": "Gandon built the stool from one finger-jointed solid ash offcut sourced by The Upcycl from kitchen manufacturing waste. Some original joints remain visible.",
+      "url": "https://www.yanngandon.com/shiftstool",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.yanngandon.com/shiftstool",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Gandon built the stool from one finger-jointed solid ash offcut sourced by The Upcycl from kitchen manufacturing waste. Some original joints remain visible."
+        }
+      ]
+    },
+    {
+      "id": "gandon-knot-stool",
+      "studioIds": [
+        "studio-yann-gandon"
+      ],
+      "type": "original-product",
+      "title": "Knot Stool",
+      "summary": "Gandon and Maxime Sauce developed a flat-pack stool whose laser-cut aluminium components are held in place by rope and knots.",
+      "url": "https://www.yanngandon.com/knotstool",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.yanngandon.com/knotstool",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Gandon and Maxime Sauce developed a flat-pack stool whose laser-cut aluminium components are held in place by rope and knots."
+        }
+      ]
+    },
+    {
+      "id": "holst-julia-west-house",
+      "studioIds": [
+        "holst"
+      ],
+      "type": "canonical-project",
+      "title": "Julia West House",
+      "summary": "Holst designed a twelve-storey cross-laminated timber building with permanent supportive housing and on-site services in Portland’s West End.",
+      "url": "https://www.holstarc.com/project/julia-west-house/",
+      "relationship": "commissioned",
+      "year": 2025,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.holstarc.com/project/julia-west-house/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Holst designed a twelve-storey cross-laminated timber building with permanent supportive housing and on-site services in Portland’s West End."
+        }
+      ]
+    },
+    {
+      "id": "holst-argyle-gardens",
+      "studioIds": [
+        "holst"
+      ],
+      "type": "canonical-project",
+      "title": "Argyle Gardens",
+      "summary": "Holst designed affordable housing in Portland using modular construction. Its co-living units include private rooms arranged around shared kitchens.",
+      "url": "https://www.holstarc.com/project/argyle-gardens/",
+      "relationship": "commissioned",
+      "year": 2020,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.holstarc.com/project/argyle-gardens/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Holst designed affordable housing in Portland using modular construction. Its co-living units include private rooms arranged around shared kitchens."
+        }
+      ]
+    },
+    {
+      "id": "ogv-rale-specimen",
+      "studioIds": [
+        "ogv-studio"
+      ],
+      "type": "original-product",
+      "title": "Rale Grotesk Specimen",
+      "summary": "OGV Studio directed and designed a saddle-stitched softcover specimen for its Rale Grotesk typeface.",
+      "url": "https://ogvstudio.com/Rale-Grotesk-Specimen",
+      "relationship": "creator",
+      "year": 2021,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ogvstudio.com/Rale-Grotesk-Specimen",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "OGV Studio directed and designed a saddle-stitched softcover specimen for its Rale Grotesk typeface."
+        }
+      ]
+    },
+    {
+      "id": "ogv-joshua-hart",
+      "studioIds": [
+        "ogv-studio"
+      ],
+      "type": "canonical-project",
+      "title": "Selected Works by Joshua Hart",
+      "summary": "OGV Studio credits itself with creative direction and editorial design for a perfect-bound softcover of work by Joshua Hart.",
+      "url": "https://ogvstudio.com/Joshua-Hart",
+      "relationship": "collaborator",
+      "year": 2022,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ogvstudio.com/Joshua-Hart",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "OGV Studio credits itself with creative direction and editorial design for a perfect-bound softcover of work by Joshua Hart."
+        }
+      ]
+    },
+    {
+      "id": "neue-digital-sf",
+      "studioIds": [
+        "neue-graphic"
+      ],
+      "type": "canonical-project",
+      "title": "DigitalSF",
+      "summary": "Neue Graphic built a website with a repeated layout for four DigitalSF products. Dark bands separate dashboards, compliance detail and other technical material.",
+      "url": "https://neuegraphic.co/work/digitalsf",
+      "relationship": "commissioned",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://neuegraphic.co/work/digitalsf",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Neue Graphic built a website with a repeated layout for four DigitalSF products. Dark bands separate dashboards, compliance detail and other technical material."
+        }
+      ]
+    },
+    {
+      "id": "neue-frame-by-frame",
+      "studioIds": [
+        "neue-graphic"
+      ],
+      "type": "canonical-project",
+      "title": "Frame By Frame",
+      "summary": "Neue Graphic developed a wordmark and typographic system for the print programmes and invitations of a cinema club at W London.",
+      "url": "https://neuegraphic.co/work/frame-by-frame",
+      "relationship": "commissioned",
+      "year": 2025,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://neuegraphic.co/work/frame-by-frame",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Neue Graphic developed a wordmark and typographic system for the print programmes and invitations of a cinema club at W London."
+        }
+      ]
+    },
+    {
+      "id": "whitney-biennial-2026",
+      "studioIds": [
+        "whitney-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "Whitney Biennial 2026",
+      "summary": "Whitney curators Marcela Guerrero and Drew Sawyer co-organized an exhibition of work by 56 artists, duos and collectives, including a work on a billboard across from the museum entrance.",
+      "url": "https://whitney.org/exhibitions/2026-biennial",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://whitney.org/exhibitions/2026-biennial",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Whitney curators Marcela Guerrero and Drew Sawyer co-organized an exhibition of work by 56 artists, duos and collectives, including a work on a billboard across from the museum entrance."
+        }
+      ]
+    },
+    {
+      "id": "whitney-lichtenstein-like-new",
+      "studioIds": [
+        "whitney-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "Roy Lichtenstein: Like New",
+      "summary": "The Whitney exhibition organized by curator Meg Onli and guest curator Alex Da Corte brought familiar paintings together with lesser-known work and four re-created murals.",
+      "url": "https://whitney.org/exhibitions/lichtenstein/",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://whitney.org/exhibitions/lichtenstein/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The Whitney exhibition organized by curator Meg Onli and guest curator Alex Da Corte brought familiar paintings together with lesser-known work and four re-created murals."
+        }
+      ]
+    },
+    {
+      "id": "vam-schiaparelli",
+      "studioIds": [
+        "victoria-and-albert-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "Schiaparelli: Fashion Becomes Art",
+      "summary": "The V&A exhibition traced the fashion house from Elsa Schiaparelli to Daniel Roseberry. The objects included an evening coat designed with Jean Cocteau in 1937.",
+      "url": "https://www.vam.ac.uk/exhibitions/schiaparelli",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/exhibitions/schiaparelli",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The V&A exhibition traced the fashion house from Elsa Schiaparelli to Daniel Roseberry. The objects included an evening coat designed with Jean Cocteau in 1937."
+        }
+      ]
+    },
+    {
+      "id": "vam-music-is-black",
+      "studioIds": [
+        "victoria-and-albert-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "The Music is Black: A British Story",
+      "summary": "The V&A East exhibition explored Black British music through an immersive headset soundtrack drawing on more than 120 tracks.",
+      "url": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The V&A East exhibition explored Black British music through an immersive headset soundtrack drawing on more than 120 tracks."
+        }
+      ]
     }
   ]
 }
