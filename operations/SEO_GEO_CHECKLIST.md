@@ -206,6 +206,12 @@ Use these exact statuses.
 - [x] Verify Preview commit `34567c2`. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Live checks verified the four revised introductions, eight official source links, the unchanged Order reference and 107 profiles in Studio search and the sitemap. Chromium checked all five referenced pages at phone and desktop widths.
 - [x] Release the first weekly batch on 1 December 2026 with owner approval. Production commit `163a784` matched the tested release tree. Cloudflare deployment `64c4ad03-ac3a-47a2-9090-79d28f82de90` succeeded. Verify four live introductions and eight source links, Order’s reference paragraph, and 107 profiles in the directory, search and sitemap. Chromium passed at 320 and 1280 px.
 
+## Milestone · Editorial and Studio invitations
+
+- [x] Use “Show us something” on the Article index and its readers. Keep the linked Contact section and use a clear email action.
+- [x] Invite people to share studio work from Coverage and Studio profiles. Keep the existing city coverage form and the profile correction route available.
+- [ ] Verify the invitation and its destination in Preview.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
