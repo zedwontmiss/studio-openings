@@ -318,7 +318,12 @@
       "employerVerified": false,
       "overview": "A museum dedicated to American art and exhibitions.",
       "jobQuery": "Whitney",
-      "website": "https://whitney.org/"
+      "website": "https://whitney.org/",
+      "selectedProjectIds": [
+        "whitney-biennial-2026",
+        "whitney-lichtenstein-like-new"
+      ],
+      "projectNarrative": "The museum uses large exhibitions to trace how art changes over time. Marcela Guerrero and Drew Sawyer brought together 56 artists, duos and collectives for the [[whitney-biennial-2026]], including a work on a billboard across from the entrance. In [[whitney-lichtenstein-like-new]], Meg Onli and guest curator Alex Da Corte placed familiar paintings alongside lesser-known work and four re-created murals."
     },
     {
       "id": "pentagram",
@@ -621,7 +626,12 @@
       "employerVerified": false,
       "overview": "Museum institution concerned with the collection and interpretation of art, design and material culture.",
       "jobQuery": "Victoria and Albert Museum",
-      "website": "https://www.vam.ac.uk/"
+      "website": "https://www.vam.ac.uk/",
+      "selectedProjectIds": [
+        "vam-schiaparelli",
+        "vam-music-is-black"
+      ],
+      "projectNarrative": "The museum gives visitors different ways to get close to the work. At South Kensington, [[vam-schiaparelli]] placed Elsa Schiaparelli’s 1937 evening coat, made with Jean Cocteau, in a show that also looked at the house under Daniel Roseberry. At V&A East, [[vam-music-is-black]] explored Black British music with a headset soundscape drawing on more than 120 tracks."
     },
     {
       "id": "design-museum",
@@ -1173,7 +1183,12 @@
       "employerVerified": false,
       "overview": "Portland design practice working in architecture and interiors.",
       "jobQuery": "Holst",
-      "website": "https://www.holstarc.com/"
+      "website": "https://www.holstarc.com/",
+      "selectedProjectIds": [
+        "holst-julia-west-house",
+        "holst-argyle-gardens"
+      ],
+      "projectNarrative": "Its Portland housing projects use different construction methods to make room for shared services and spaces. Holst designed the twelve-storey [[holst-julia-west-house]] in cross-laminated timber, with apartments and on-site support for people who have experienced homelessness. At [[holst-argyle-gardens]], a modular layout puts some residents in smaller rooms grouped around shared kitchens."
     },
     {
       "id": "shape-architecture",
@@ -2446,7 +2461,12 @@
       "overview": "Independent practice established in 2025, working across brand identity, digital design and creative direction from Melbourne and London.",
       "jobQuery": "Neue Graphic",
       "website": "https://neuegraphic.co/",
-      "foundingYear": 2025
+      "foundingYear": 2025,
+      "selectedProjectIds": [
+        "neue-digital-sf",
+        "neue-frame-by-frame"
+      ],
+      "projectNarrative": "A repeated layout gives the reader a way into unfamiliar material. On the [[neue-digital-sf]] website, Neue Graphic used the same structure to introduce four construction software products, giving technical content its own dark panels. For the [[neue-frame-by-frame]] cinema club at W London, the studio used a single wordmark and editorial type across printed invitations and programmes that could change with each season."
     },
     {
       "id": "emission",
@@ -2883,7 +2903,12 @@
       "overview": "Independent practice founded in 2020, combining graphic design, typography, publishing and artistic research.",
       "jobQuery": "OGV Studio",
       "website": "https://ogvstudio.com/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "selectedProjectIds": [
+        "ogv-rale-specimen",
+        "ogv-joshua-hart"
+      ],
+      "projectNarrative": "Print gives the studio a way to work through scale, sequence and binding. The saddle-stitched [[ogv-rale-specimen]] puts its sans-serif typeface at the centre of a softcover booklet. For [[ogv-joshua-hart]], OGV took on creative direction and editorial design, with the work gathered in a perfect-bound softcover."
     },
     {
       "id": "77-media",
@@ -3312,7 +3337,12 @@
       "jobQuery": "Studio Yann Gandon",
       "website": "https://www.yanngandon.com/",
       "foundingYear": 2023,
-      "foundingYearNote": "Official studio page states 2023; Adorno profile states 2020. Exact year unresolved."
+      "foundingYearNote": "Official studio page states 2023; Adorno profile states 2020. Exact year unresolved.",
+      "selectedProjectIds": [
+        "gandon-shift-stool",
+        "gandon-knot-stool"
+      ],
+      "projectNarrative": "The way a piece goes together is part of what you see. Gandon made each [[gandon-shift-stool]] from one ash panel offcut sourced by The Upcycl, leaving some of the original finger joints visible. In the [[gandon-knot-stool]], made with Maxime Sauce, rope and knots hold laser-cut aluminium parts together and lets the piece travel flat."
     },
     {
       "id": "atelier-lk",
