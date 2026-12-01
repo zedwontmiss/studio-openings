@@ -223,7 +223,7 @@ Use these exact statuses.
 ## Milestone · Studio project link hierarchy
 
 - [x] Italicize linked project titles. Keep collaborator text dark and use a softer underline.
-- [ ] Verify both link styles and destinations in Preview.
+- [x] Verify [Preview](https://98ae847b.studio-openings.pages.dev/studio/nxt-museum) commit `b565ccf` on 1 December 2026. All 83 suites, 140 JavaScript syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked both styles, unchanged destinations, keyboard activation and fit at 320 and 1280 px. Both Preview pages returned noindex.
 - [ ] Production release after owner review.
 
 ## Milestone · About credo
