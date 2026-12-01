@@ -225,7 +225,7 @@ Use these exact statuses.
 - [x] Italicize linked project titles. Keep collaborator text dark and use a softer underline.
 - [x] Verify [Preview](https://98ae847b.studio-openings.pages.dev/studio/nxt-museum) commit `b565ccf` on 1 December 2026. All 83 suites, 140 JavaScript syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked both styles, unchanged destinations, keyboard activation and fit at 320 and 1280 px. Both Preview pages returned noindex.
 - [x] Set linked project titles in bold in the follow-up Preview.
-- [ ] Verify the bold project title and collaborator credit in Preview.
+- [x] Verify [Preview](https://f39bad6c.studio-openings.pages.dev/studio/nxt-museum) commit `f9d1a0c` on 1 December 2026. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked bold titles, regular-weight credits, keyboard activation, and fit on both profiles at 320 and 1280 px. Both pages returned noindex.
 - [ ] Production release after owner review.
 
 ## Milestone · About credo
