@@ -30,3 +30,33 @@ const featuredRows=[...archive.matchAll(/<article[^>]*data-editorial-highlighted
 assert.deepEqual(featuredRows.sort(),[...new Set(highlights)].sort(),'Feature and selected articles must be marked for archive deduplication');
 assert.equal([...archive.matchAll(/class="editorial-card"/g)].length,source.articles.filter(article=>article.status==='published').length,'Search must still retain every published article');
 assert.ok(!output.get('article.html').includes('so-editorial-archive-label'),'Show the archive heading only when archive entries are visible');
+
+const sponsorsCopy={
+ ...sample,
+ slug:'fixture-paid',
+ title:'Paid fixture headline',
+ sponsor:'Fixture Studio',
+ cityIds:['gb--england--london'],
+ blocks:[{type:'paragraph',text:'This is the studio’s own text.'},{
+  type:'links',links:[{label:'Studio site',url:'https://example.org/portfolio'},{label:'Studio directory',path:'/studio'}]
+ }],
+};
+const paidOutput=compile({articles:[sponsorsCopy],featured:sponsorsCopy.slug},index,reader);
+const paidReader=paidOutput.get('article/fixture-paid.html');
+assert.match(paidReader, /Paid advertisement<\/span><h1>Paid fixture headline/);
+assert.ok(paidReader.includes('<strong>Fixture Studio</strong>'));
+assert.ok(paidReader.includes('"author":{"@type":"Organization","name":"Fixture Studio"}'));
+assert.ok(paidReader.includes('href="https://example.org/portfolio" rel="sponsored"'));
+assert.ok(paidReader.includes('<a href="/studio">Studio directory</a>'));
+assert.equal((paidOutput.get('article.html').match(/>Paid advertisement<\/span>/g)||[]).length,1);
+assert.ok(!paidOutput.get('article.html').split('id="editorial-list"')[0].includes('/article/fixture-paid'));
+assert.ok(paidOutput.get('article.html').includes('data-paid-article'));
+assert.ok(paidOutput.get('article/feed.xml').includes('<title>Paid advertisement · Paid fixture headline</title>'));
+assert.ok(paidOutput.get('lib/local-editorial.js').includes('"sponsor":"Fixture Studio"'));
+assert.ok(paidOutput.get('lib/editorial-workspace-index.js').includes('"sponsor":"Fixture Studio"'));
+assert.ok(!output.get('article.html').includes('data-paid-article'));
+assert.throws(()=>compile({articles:[{...sponsorsCopy,author:'Different author'}]},index,reader),/sponsor byline/);
+assert.throws(()=>compile({articles:[{...sponsorsCopy,sponsor:undefined}]},index,reader),/sponsored copy/);
+assert.throws(()=>compile({articles:[{...sponsorsCopy,blocks:[{
+ type:'links',links:[{label:'Unsafe',url:'javascript:alert(1)'}]
+}]}]},index,reader),/must use HTTPS/);

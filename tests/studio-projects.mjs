@@ -6,6 +6,7 @@ const p=projects[0],valid=x=>validateStudioProjects(x,studios,today).ok;
 assert.ok(!valid([p,p]));assert.ok(!valid([{...p,studioIds:['missing-studio']}]));assert.ok(!valid([{...p,relationship:'unknown'}]));assert.ok(!valid([{...p,status:'reviewed'}]));assert.ok(valid([{...p,status:'reviewed',reviewConfirmed:true}]));assert.ok(!valid([{...p,score:90}]));assert.ok(!valid([{...p,evidence:[]} ]));assert.ok(!valid([{...p,url:'http://example.com'}]));
 
 const projectsById=new Map(projects.map(project=>[project.id,project]));
+const studiosById=new Map(studios.map(studio=>[studio.id,studio]));
 for(const studio of studios){
  const selected=selectStudioProjects(studio,projectsById);
  const html=readFileSync(new URL('../studio/'+studio.slug+'.html',import.meta.url),'utf8');
@@ -13,7 +14,18 @@ for(const studio of studios){
  assert.ok(intro,studio.id);
  const sources=[...intro.matchAll(/<a class="studio-project-link" href="([^"]+)"/g)].map(match=>match[1]);
  assert.deepEqual(sources.sort(),selected.map(project=>project.url).sort(),studio.id);
+ const linked=[...intro.matchAll(/<a class="studio-collaborator-link" href="\/studio\/([^"]+)"/g)].map(match=>match[1]);
+ const credited=selected.flatMap(project=>project.studioIds).filter(id=>id!==studio.id).map(id=>studiosById.get(id).slug);
+ assert.ok(linked.every(slug=>credited.includes(slug)),studio.id);
  assert.ok(!intro.includes('[[')&&!html.includes('id="selected-work"'),studio.id);
+}
+
+const shared=projectsById.get('nxt-museum-show-me-the-light');
+assert.deepEqual(shared.studioIds,['nxt-museum','studio-vrij']);
+for(const [studio,other] of [['nxt-museum','studio-vrij'],['studio-vrij','nxt-museum']]){
+ const page=readFileSync(new URL('../studio/'+studio+'.html',import.meta.url),'utf8');
+ assert.ok(page.includes('class="studio-collaborator-link" href="/studio/'+other+'"'));
+ assert.ok(page.includes('class="studio-project-link" href="'+shared.url+'"'));
 }
 
 const studio=studios.find(record=>record.id==='sotanaka');

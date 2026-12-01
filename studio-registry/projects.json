@@ -920,7 +920,8 @@
     {
       "id": "nxt-museum-show-me-the-light",
       "studioIds": [
-        "nxt-museum"
+        "nxt-museum",
+        "studio-vrij"
       ],
       "type": "canonical-project",
       "title": "Show Me the Light",
@@ -935,6 +936,12 @@
           "kind": "official",
           "reviewedOn": "2026-11-30",
           "claim": "An August 2026 shared VR dance floor by Studio Vrij and Brass Rave Unit, hosted at Nxt Museum."
+        },
+        {
+          "url": "https://www.studio-vrij.com/en/projecten/the-vr-silent-disco",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The studio case study credits Studio Vrij and Brass Rave Unit as collaborators. Nxt Museum’s event listing documents the August 2026 edition it hosted."
         }
       ]
     },

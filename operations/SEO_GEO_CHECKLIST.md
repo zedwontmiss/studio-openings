@@ -213,6 +213,12 @@ Use these exact statuses.
 - [x] Verify Preview commit `685e8c7`. All 83 test suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium followed the invitation from the Article index, an article, a studio profile, and Coverage to the correct Contact email link at 320 and 1280 px. Preview indexing protection and sitemap parity passed.
 - [ ] Production release after owner review.
 
+## Milestone · Paid articles and collaborative credits
+
+- [x] Explain the sponsor-written proposal on Advertise and show the paid label in the example. Add support for a sponsor byline, visible disclosures and marked paid links in the editorial compiler. Keep paid articles out of the editorial rotation and SIGNAL draft selections.
+- [x] Credit Nxt Museum and Studio Vrij on the shared Show Me the Light record. Put the official project link and the reciprocal profile link in each introduction.
+- [ ] Verify the revised Advertise and studio pages in Preview.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.

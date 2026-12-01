@@ -8,7 +8,7 @@
  var pool=[];
  for(var i=0;i<rows.length;i++){
   var link=rows[i].querySelector('h2 a'),date=rows[i].querySelector('time');
-  if(!link||!date||rows[i].hasAttribute('data-demo-placement'))continue;
+  if(!link||!date||rows[i].hasAttribute('data-demo-placement')||rows[i].hasAttribute('data-paid-article'))continue;
   var path=link.getAttribute('href');
   if(highlights.indexOf(path)===-1)pool.push({row:rows[i],link:link,date:date,path:path});
  }
