@@ -238,7 +238,7 @@ Use these exact statuses.
 
 - [x] Draft two officially sourced projects per profile. Built Environment covers Marie Jagd and NICEWORKSHOP. Visual & Digital Design covers Pandora Studio and By Default. Arts & Cultural Institutions covers the Design Museum and Moment Factory.
 - [x] Update the existing studio batch automation to discover new candidates, check for duplicates and draft up to six existing profile upgrades in the same run. Keep the verified Monday, Wednesday and Friday schedule.
-- [ ] Verify the six revised profiles in Preview.
+- [x] Verify [Preview](https://7b6630b1.studio-openings.pages.dev/studio/marie-jagd) commit `4292db1` on 1 December 2026. All 83 tests, 140 syntax checks, GitHub Actions and Cloudflare Pages passed. Live checks verified 32 project paragraphs across the directory and all 142 sitemap URLs. All 13 official evidence links returned HTTP 200, and Chromium verified the six revised paragraphs and bold project links at 320 and 1280 px.
 - [ ] Production release after owner review.
 
 ## Milestone · About credo
