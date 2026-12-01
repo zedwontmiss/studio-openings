@@ -5,7 +5,7 @@
 .studio-website,.studio-careers a{color:#111;font-weight:700;text-decoration:underline}
 .studio-intro{font-size:22px;line-height:1.45;max-width:680px;margin:36px 0 44px}
 .studio-intro .studio-project-link,.studio-intro .studio-collaborator-link{color:inherit;text-decoration:underline}
-.studio-intro .studio-project-link{font-style:italic}
+.studio-intro .studio-project-link{font-weight:700}
 .studio-intro .studio-collaborator-link{-webkit-text-decoration-color:#767676;text-decoration-color:#767676}
 .studio-intro .studio-collaborator-link:hover,.studio-intro .studio-collaborator-link:focus{-webkit-text-decoration-color:currentColor;text-decoration-color:currentColor}
 .studio-public-profile section{margin:32px 0}
