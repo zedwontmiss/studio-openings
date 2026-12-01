@@ -651,7 +651,12 @@
       "employerVerified": false,
       "overview": "Museum dedicated to contemporary design across architecture, objects, graphics and digital culture.",
       "jobQuery": "Design Museum",
-      "website": "https://designmuseum.org/"
+      "website": "https://designmuseum.org/",
+      "selectedProjectIds": [
+        "design-museum-simone-brewster",
+        "design-museum-nue-black-aesthetic"
+      ],
+      "projectNarrative": "The museum puts individual practices in view alongside wider group shows. The free display [[design-museum-simone-brewster]], curated by Hadeel Eltayeb, includes Brewster’s Negrita bench in ebonised tulipwood. Brewster is also one of the designers in [[design-museum-nue-black-aesthetic]], an exhibition that brings together more than 100 objects across fashion, furniture, architecture and other disciplines."
     },
     {
       "id": "sfmoma",
@@ -1238,7 +1243,12 @@
       "employerVerified": false,
       "overview": "Multimedia studio developing experiential environments and interactive productions.",
       "jobQuery": "Moment Factory",
-      "website": "https://momentfactory.com/"
+      "website": "https://momentfactory.com/",
+      "selectedProjectIds": [
+        "moment-factory-aura-invalides",
+        "moment-factory-akadi-lumina"
+      ],
+      "projectNarrative": "Visitors see the work by moving through it. At [[moment-factory-aura-invalides]], commissioned by Cultival in partnership with the Musée de l’Armée, the studio designed a nighttime experience beneath the dome at Les Invalides. For [[moment-factory-akadi-lumina]] in Bouctouche, it worked with local artists, musicians and writers on a 1.5-kilometre night walk shaped by Acadian stories."
     },
     {
       "id": "studio-dumbar",
@@ -2177,7 +2187,12 @@
       "overview": "Independent design practice founded in 2023, developing brand identities and creative direction for businesses.",
       "jobQuery": "Pandora Studio",
       "website": "https://bypandora.studio/",
-      "foundingYear": 2023
+      "foundingYear": 2023,
+      "selectedProjectIds": [
+        "pandora-albita",
+        "pandora-indie-light-house"
+      ],
+      "projectNarrative": "Drawn shapes do different jobs across the studio’s work. For [[pandora-albita]], Pandora illustrated and designed a children’s book by Elena Martin Gordo, drawing on the native plants of the Canary Islands. For [[pandora-indie-light-house]], it used a mix of geometric shapes in the identity for a space that brings art, learning and mentorship together."
     },
     {
       "id": "by-default",
@@ -2209,7 +2224,12 @@
       "overview": "Creative technology studio established in 2023 with a focus on inclusive digital design.",
       "jobQuery": "By Default",
       "website": "https://bydefault.studio/",
-      "foundingYear": 2023
+      "foundingYear": 2023,
+      "selectedProjectIds": [
+        "by-default-mcvalue",
+        "by-default-back-in-session"
+      ],
+      "projectNarrative": "The studio builds campaigns around something people can do. Working with REVOLT on [[by-default-mcvalue]], it designed a memory card game that matched players with a meal. For Verizon’s [[by-default-back-in-session]] tour, the two teams worked together on an interactive RSVP site, while By Default developed augmented-reality filters attendees could use on their phones."
     },
     {
       "id": "savoirfaire",
@@ -2733,7 +2753,12 @@
       "overview": "Independent design practice established in 2021, exploring material properties through furniture, objects and spaces.",
       "jobQuery": "NICEWORKSHOP",
       "website": "https://www.niceworkshop.net/",
-      "foundingYear": 2021
+      "foundingYear": 2021,
+      "selectedProjectIds": [
+        "niceworkshop-bolt-chair",
+        "niceworkshop-new-form-dining-chair"
+      ],
+      "projectNarrative": "The studio often leaves the hardware in view. The [[niceworkshop-bolt-chair]] builds its structure from threaded bolts and nuts. For the [[niceworkshop-new-form-dining-chair]], NICEWORKSHOP worked with FORMAT to turn recycled aluminium formwork into a seat, using bolts and nuts to hold the panels together."
     },
     {
       "id": "saika-katagiri-studio",
@@ -3366,7 +3391,12 @@
       "overview": "Independent practice founded in 2022, working with natural materials and craftsmanship across interiors, furniture and objects.",
       "jobQuery": "Marie Jagd",
       "website": "https://mariejagd.dk/",
-      "foundingYear": 2022
+      "foundingYear": 2022,
+      "selectedProjectIds": [
+        "marie-jagd-doesburg",
+        "marie-jagd-ordrup"
+      ],
+      "projectNarrative": "Her residential work starts with the rooms she finds. For [[marie-jagd-doesburg]], Jagd renovated a floor of a fifteenth-century Dutch townhouse and designed the Cove sofa for it. At [[marie-jagd-ordrup]], she is renovating a 1924 apartment that also houses her studio."
     },
     {
       "id": "office-of-tangible-space",
