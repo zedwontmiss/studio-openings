@@ -3050,9 +3050,10 @@
       "foundingYear": 2020,
       "selectedProjectIds": [
         "studio-vrij-tulip-mania",
-        "studio-vrij-chaos-in-the-lab"
+        "studio-vrij-chaos-in-the-lab",
+        "nxt-museum-show-me-the-light"
       ],
-      "projectNarrative": "Its virtual worlds give visitors something to figure out for themselves. In [[studio-vrij-tulip-mania]], two players enter a seventeenth-century Amsterdam inn and take part in a tulip bulb auction. For Cinekid Festival, the studio worked with BNNVARA on [[studio-vrij-chaos-in-the-lab]], where children experiment with ways to put out a simulated fire."
+      "projectNarrative": "Its virtual worlds give visitors something to figure out for themselves. In [[studio-vrij-tulip-mania]], two players enter a seventeenth-century Amsterdam inn and take part in a tulip bulb auction. For Cinekid Festival, the studio worked with BNNVARA on [[studio-vrij-chaos-in-the-lab]], where children experiment with ways to put out a simulated fire. For [[nxt-museum-show-me-the-light]], the studio built a shared VR dance floor with Brass Rave Unit. [[studio:nxt-museum]] hosted its August 2026 edition."
     },
     {
       "id": "nxt-museum",
@@ -3089,7 +3090,7 @@
         "nxt-museum-still-processing",
         "nxt-museum-show-me-the-light"
       ],
-      "projectNarrative": "The programme moves between exhibitions about how we see and events that ask visitors to join in. In [[nxt-museum-still-processing]], seven large installations explored how people and machines process images. In August 2026, the museum hosted [[nxt-museum-show-me-the-light]], a shared VR dance floor by Studio Vrij and Brass Rave Unit."
+      "projectNarrative": "The programme moves between exhibitions about how we see and events that ask visitors to join in. In [[nxt-museum-still-processing]], seven large installations explored how people and machines process images. In August 2026, the museum hosted [[nxt-museum-show-me-the-light]], a shared VR dance floor created by [[studio:studio-vrij]] with Brass Rave Unit."
     },
     {
       "id": "antinomy",
