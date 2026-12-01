@@ -1215,6 +1215,269 @@
           "claim": "Ordinary Folk’s 2026 short adapts a story by Nate DiMeo about Samuel Morse’s life as a painter and path to the telegraph."
         }
       ]
+    },
+    {
+      "id": "marie-jagd-doesburg",
+      "studioIds": [
+        "marie-jagd"
+      ],
+      "type": "canonical-project",
+      "title": "Doesburg Town House",
+      "summary": "Jagd renovated and designed the interior of a floor in a Dutch townhouse dating to 1460. Her studio notes that the Cove sofa was developed for this interior.",
+      "url": "https://mariejagd.dk/pages/doesburg-town-house",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://mariejagd.dk/pages/doesburg-town-house",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Jagd renovated and designed the interior of a floor in a Dutch townhouse dating to 1460."
+        },
+        {
+          "url": "https://mariejagd.dk/products/cove-sofa",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Marie Jagd identifies the Doesburg Town House as the project for which the Cove sofa was developed."
+        }
+      ]
+    },
+    {
+      "id": "marie-jagd-ordrup",
+      "studioIds": [
+        "marie-jagd"
+      ],
+      "type": "canonical-project",
+      "title": "Ordrup Apartment & Studio",
+      "summary": "Jagd is renovating a 1924 apartment that serves as her home and studio in Ordrup, Denmark. The practice lists the project as ongoing.",
+      "url": "https://mariejagd.dk/pages/home-with-studio",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://mariejagd.dk/pages/home-with-studio",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Jagd is renovating a 1924 apartment that serves as her home and studio in Ordrup, Denmark. The practice lists the project as ongoing."
+        }
+      ]
+    },
+    {
+      "id": "niceworkshop-bolt-chair",
+      "studioIds": [
+        "niceworkshop"
+      ],
+      "type": "original-product",
+      "title": "Bolt Chair",
+      "summary": "NICEWORKSHOP uses threaded bolts and nuts as the structural elements of the Bolt Chair.",
+      "url": "https://www.niceworkshop.net/boltchair",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.niceworkshop.net/boltchair",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "NICEWORKSHOP uses threaded bolts and nuts as the structural elements of the Bolt Chair."
+        }
+      ]
+    },
+    {
+      "id": "niceworkshop-new-form-dining-chair",
+      "studioIds": [
+        "niceworkshop"
+      ],
+      "type": "original-product",
+      "title": "New Form Dining Chair",
+      "summary": "NICEWORKSHOP and FORMAT developed a dining chair from remanufactured aluminium formwork, fastened with bolts and nuts.",
+      "url": "https://www.niceworkshop.net/newformdiningchair",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.niceworkshop.net/newformdiningchair",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "NICEWORKSHOP and FORMAT developed a dining chair from remanufactured aluminium formwork, fastened with bolts and nuts."
+        }
+      ]
+    },
+    {
+      "id": "pandora-albita",
+      "studioIds": [
+        "pandora-studio"
+      ],
+      "type": "canonical-project",
+      "title": "Albita, the seed",
+      "summary": "Pandora Studio illustrated and designed Elena Martin Gordo’s children’s book. The illustrated flowers draw on the native flora of the Canary Islands.",
+      "url": "https://bypandora.studio/work/albita-the-seed/",
+      "relationship": "collaborator",
+      "year": 2025,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://bypandora.studio/work/albita-the-seed/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Pandora Studio illustrated and designed Elena Martin Gordo’s children’s book. The illustrated flowers draw on the native flora of the Canary Islands."
+        }
+      ]
+    },
+    {
+      "id": "pandora-indie-light-house",
+      "studioIds": [
+        "pandora-studio"
+      ],
+      "type": "canonical-project",
+      "title": "Indie Light House",
+      "summary": "Pandora Studio developed the concept, brand identity and UI for Indie Light House, drawing on a range of shapes for a multidisciplinary creative space.",
+      "url": "https://bypandora.studio/work/indielighthouse/",
+      "relationship": "commissioned",
+      "year": 2025,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://bypandora.studio/work/indielighthouse/",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Pandora Studio developed the concept, brand identity and UI for Indie Light House, drawing on a range of shapes for a multidisciplinary creative space."
+        }
+      ]
+    },
+    {
+      "id": "by-default-mcvalue",
+      "studioIds": [
+        "by-default"
+      ],
+      "type": "canonical-project",
+      "title": "McDonald’s McValue card game",
+      "summary": "By Default worked with REVOLT to design and build a memory card game that matched players with a meal for the McValue campaign.",
+      "url": "https://bydefault.studio/work/mcdonalds-mcvalue-flip-the-cards",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://bydefault.studio/work/mcdonalds-mcvalue-flip-the-cards",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "By Default worked with REVOLT to design and build a memory card game that matched players with a meal for the McValue campaign."
+        }
+      ]
+    },
+    {
+      "id": "by-default-back-in-session",
+      "studioIds": [
+        "by-default"
+      ],
+      "type": "canonical-project",
+      "title": "Back In Session",
+      "summary": "By Default partnered with REVOLT on the campaign identity, interactive RSVP site and AR filters for Verizon’s Back In Session HBCU tour.",
+      "url": "https://bydefault.studio/work/transforming-presence-into-cultural-belonging",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://bydefault.studio/work/transforming-presence-into-cultural-belonging",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "By Default partnered with REVOLT on the campaign identity, interactive RSVP site and AR filters for Verizon’s Back In Session HBCU tour."
+        }
+      ]
+    },
+    {
+      "id": "design-museum-simone-brewster",
+      "studioIds": [
+        "design-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "PLATFORM: Simone Brewster",
+      "summary": "The Design Museum presented Simone Brewster’s first museum show in its free PLATFORM series, curated by Hadeel Eltayeb. The selected work includes Brewster’s Negrita bench.",
+      "url": "https://designmuseum.org/exhibitions/platform-simone-brewster",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://designmuseum.org/exhibitions/platform-simone-brewster",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The Design Museum presented Simone Brewster’s first museum show in its free PLATFORM series, curated by Hadeel Eltayeb. The selected work includes Brewster’s Negrita bench."
+        }
+      ]
+    },
+    {
+      "id": "design-museum-nue-black-aesthetic",
+      "studioIds": [
+        "design-museum"
+      ],
+      "type": "cultural-initiative",
+      "title": "The Nue Black Aesthetic",
+      "summary": "The Design Museum’s exhibition brings together more than 100 objects and includes work by Simone Brewster alongside other contemporary Black designers.",
+      "url": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+      "relationship": "creator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "The Design Museum’s exhibition brings together more than 100 objects and includes work by Simone Brewster alongside other contemporary Black designers."
+        }
+      ]
+    },
+    {
+      "id": "moment-factory-aura-invalides",
+      "studioIds": [
+        "moment-factory"
+      ],
+      "type": "canonical-project",
+      "title": "AURA Invalides",
+      "summary": "Cultival commissioned Moment Factory to create a nighttime experience beneath the dome at Les Invalides, in partnership with the Musée de l’Armée.",
+      "url": "https://momentfactory.com/products/aura-invalides",
+      "relationship": "commissioned",
+      "year": 2023,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://momentfactory.com/products/aura-invalides",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Cultival commissioned Moment Factory to create a nighttime experience beneath the dome at Les Invalides, in partnership with the Musée de l’Armée."
+        }
+      ]
+    },
+    {
+      "id": "moment-factory-akadi-lumina",
+      "studioIds": [
+        "moment-factory"
+      ],
+      "type": "cultural-initiative",
+      "title": "Akadi Lumina",
+      "summary": "Moment Factory developed a 1.5-kilometre night walk in Bouctouche with local artists, musicians and writers, drawing on Acadian culture.",
+      "url": "https://momentfactory.com/products/akadi-lumina",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://momentfactory.com/products/akadi-lumina",
+          "kind": "official",
+          "reviewedOn": "2026-12-01",
+          "claim": "Moment Factory developed a 1.5-kilometre night walk in Bouctouche with local artists, musicians and writers, drawing on Acadian culture."
+        }
+      ]
     }
   ]
 }

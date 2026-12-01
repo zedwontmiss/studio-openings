@@ -234,6 +234,13 @@ Use these exact statuses.
 - [x] Add two officially sourced projects and a transition to each of five additional studio introductions. Verify the sixth review profile already meets the format with three sourced projects.
 - [x] Release on 1 December 2026 with owner approval. Cloudflare Pages deployments passed for Preview `53934c0` and production `edb35a6` (`183e7c48-5f90-4c7e-a5dd-124c9e3fe0a5`). Both branches passed all 83 suites and 140 syntax checks. Live checks verified all 26 profiles with sourced project paragraphs, all 13 official links in the six-profile review set, phone and desktop fit, and the 142 production sitemap URLs.
 
+## Milestone · Six existing studio profile upgrades
+
+- [x] Draft two officially sourced projects per profile. Built Environment covers Marie Jagd and NICEWORKSHOP. Visual & Digital Design covers Pandora Studio and By Default. Arts & Cultural Institutions covers the Design Museum and Moment Factory.
+- [x] Update the existing studio batch automation to discover new candidates, check for duplicates and draft up to six existing profile upgrades in the same run. Keep the verified Monday, Wednesday and Friday schedule.
+- [ ] Verify the six revised profiles in Preview.
+- [ ] Production release after owner review.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
