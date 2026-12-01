@@ -220,6 +220,12 @@ Use these exact statuses.
 - [x] Verify Preview commit `a8b1682` on 1 December 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions, and [Cloudflare Pages](https://707f7ba4.studio-openings.pages.dev/advertise) passed. Chromium checked the Advertise example and followed both project-credit links at 320 and 1280 px. A local paid-article fixture verified the listing, reader, byline, link markup and global search disclosure using deployed assets. Preview indexing protection and production sitemap parity passed, including all 107 studio profiles.
 - [ ] Production release after owner review.
 
+## Milestone · Studio project link hierarchy
+
+- [x] Italicize linked project titles. Keep collaborator text dark and use a softer underline.
+- [ ] Verify both link styles and destinations in Preview.
+- [ ] Production release after owner review.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
