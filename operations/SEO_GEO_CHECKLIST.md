@@ -218,7 +218,8 @@ Use these exact statuses.
 - [x] Explain the sponsor-written proposal on Advertise and show the paid label in the example. Add support for a sponsor byline, visible disclosures and marked paid links in the editorial compiler. Keep paid articles out of the editorial rotation and SIGNAL draft selections.
 - [x] Credit Nxt Museum and Studio Vrij on the shared Show Me the Light record. Put the official project link and the reciprocal profile link in each introduction.
 - [x] Verify Preview commit `a8b1682` on 1 December 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions, and [Cloudflare Pages](https://707f7ba4.studio-openings.pages.dev/advertise) passed. Chromium checked the Advertise example and followed both project-credit links at 320 and 1280 px. A local paid-article fixture verified the listing, reader, byline, link markup and global search disclosure using deployed assets. Preview indexing protection and production sitemap parity passed, including all 107 studio profiles.
-- [ ] Production release after owner review.
+- [x] Release the collaborative project credits with the studio profile typography update.
+- [ ] Sponsored article format release after owner review.
 
 ## Milestone · Studio project link hierarchy
 
@@ -226,7 +227,7 @@ Use these exact statuses.
 - [x] Verify [Preview](https://98ae847b.studio-openings.pages.dev/studio/nxt-museum) commit `b565ccf` on 1 December 2026. All 83 suites, 140 JavaScript syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked both styles, unchanged destinations, keyboard activation and fit at 320 and 1280 px. Both Preview pages returned noindex.
 - [x] Set linked project titles in bold in the follow-up Preview.
 - [x] Verify [Preview](https://f39bad6c.studio-openings.pages.dev/studio/nxt-museum) commit `f9d1a0c` on 1 December 2026. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked bold titles, regular-weight credits, keyboard activation, and fit on both profiles at 320 and 1280 px. Both pages returned noindex.
-- [ ] Production release after owner review.
+- [x] Release on 1 December 2026 with owner approval. Production commit `c97c7f6` passed the Cloudflare Pages deployment `aff1368b-b6f9-4a46-8cf6-48d7d29391a9`. All 83 suites and 140 syntax checks passed on the release tree. The live Nxt Museum and Studio Vrij pages passed the style, link, keyboard, canonical and layout checks at 320 and 1280 px. The live stylesheet matched the release and all 142 sitemap URLs matched the baseline.
 
 ## Milestone · About credo
 
