@@ -229,6 +229,11 @@ Use these exact statuses.
 - [x] Verify [Preview](https://f39bad6c.studio-openings.pages.dev/studio/nxt-museum) commit `f9d1a0c` on 1 December 2026. All 83 suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium checked bold titles, regular-weight credits, keyboard activation, and fit on both profiles at 320 and 1280 px. Both pages returned noindex.
 - [x] Release on 1 December 2026 with owner approval. Production commit `c97c7f6` passed the Cloudflare Pages deployment `aff1368b-b6f9-4a46-8cf6-48d7d29391a9`. All 83 suites and 140 syntax checks passed on the release tree. The live Nxt Museum and Studio Vrij pages passed the style, link, keyboard, canonical and layout checks at 320 and 1280 px. The live stylesheet matched the release and all 142 sitemap URLs matched the baseline.
 
+## Milestone · Studio profile editorial format
+
+- [x] Add two officially sourced projects and a transition to each of five additional studio introductions. Verify the sixth review profile already meets the format with three sourced projects.
+- [x] Release on 1 December 2026 with owner approval. Cloudflare Pages deployments passed for Preview `53934c0` and production `edb35a6` (`183e7c48-5f90-4c7e-a5dd-124c9e3fe0a5`). Both branches passed all 83 suites and 140 syntax checks. Live checks verified all 26 profiles with sourced project paragraphs, all 13 official links in the six-profile review set, phone and desktop fit, and the 142 production sitemap URLs.
+
 ## Milestone · About credo
 
 - [x] Replace the About body with three sentences. Keep direct navigation to Jobs, Studio, Article, coverage and studio corrections.
