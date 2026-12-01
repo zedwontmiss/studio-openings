@@ -210,7 +210,8 @@ Use these exact statuses.
 
 - [x] Use “Show us something” on the Article index and its readers. Keep the linked Contact section and use a clear email action.
 - [x] Invite people to share studio work from Coverage and Studio profiles. Keep the existing city coverage form and the profile correction route available.
-- [ ] Verify the invitation and its destination in Preview.
+- [x] Verify Preview commit `685e8c7`. All 83 test suites, 140 syntax checks, GitHub Actions, and Cloudflare Pages passed. Chromium followed the invitation from the Article index, an article, a studio profile, and Coverage to the correct Contact email link at 320 and 1280 px. Preview indexing protection and sitemap parity passed.
+- [ ] Production release after owner review.
 
 ## Milestone · About credo
 
