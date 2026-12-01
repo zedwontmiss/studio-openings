@@ -217,7 +217,8 @@ Use these exact statuses.
 
 - [x] Explain the sponsor-written proposal on Advertise and show the paid label in the example. Add support for a sponsor byline, visible disclosures and marked paid links in the editorial compiler. Keep paid articles out of the editorial rotation and SIGNAL draft selections.
 - [x] Credit Nxt Museum and Studio Vrij on the shared Show Me the Light record. Put the official project link and the reciprocal profile link in each introduction.
-- [ ] Verify the revised Advertise and studio pages in Preview.
+- [x] Verify Preview commit `a8b1682` on 1 December 2026. All 83 local suites, 140 JavaScript syntax checks, GitHub Actions, and [Cloudflare Pages](https://707f7ba4.studio-openings.pages.dev/advertise) passed. Chromium checked the Advertise example and followed both project-credit links at 320 and 1280 px. A local paid-article fixture verified the listing, reader, byline, link markup and global search disclosure using deployed assets. Preview indexing protection and production sitemap parity passed, including all 107 studio profiles.
+- [ ] Production release after owner review.
 
 ## Milestone · About credo
 
