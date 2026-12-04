@@ -11,7 +11,7 @@
       "summary": "A studio-operated design retail concept bringing furniture, objects and art into a residential setting.",
       "url": "https://tadaimacph.com/studio/apartment-store",
       "relationship": "owner",
-      "status": "candidate",
+      "status": "reviewed",
       "evidence": [
         {
           "url": "https://tadaimacph.com/studio/apartment-store",
@@ -24,9 +24,16 @@
           "kind": "official",
           "reviewedOn": "2026-11-26",
           "claim": "Official timeline confirms opening of the Apartment Store in 2026 as a setting for curated pieces and the practice’s own designs."
+        },
+        {
+          "url": "https://tadaimacph.com/studio/apartment-store",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Tadaima arranged furniture, textiles and art across the rooms of its second-floor Copenhagen store."
         }
       ],
-      "year": 2026
+      "year": 2026,
+      "reviewConfirmed": true
     },
     {
       "id": "wombot-odetari",
@@ -1738,6 +1745,327 @@
           "kind": "official",
           "reviewedOn": "2026-12-01",
           "claim": "The V&A East exhibition explored Black British music through an immersive headset soundtrack drawing on more than 120 tracks."
+        }
+      ]
+    },
+    {
+      "id": "tadaima-fredericia-collection",
+      "studioIds": [
+        "tadaima"
+      ],
+      "type": "original-product",
+      "title": "Tadaima × Fredericia collection",
+      "summary": "Tadaima and Fredericia developed a collection of hand-blown glass vases, a cushion and a throw together.",
+      "url": "https://www.fredericia.com/tadaima",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.fredericia.com/tadaima",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Tadaima and Fredericia developed a collection of hand-blown glass vases, a cushion and a throw together."
+        }
+      ]
+    },
+    {
+      "id": "kiq-tokyo-color",
+      "studioIds": [
+        "kiq"
+      ],
+      "type": "canonical-project",
+      "title": "Tokyo Color",
+      "summary": "KiQ reinterpreted contemporary Tokyo streetscapes as patterns for Tokyo Yuzen textiles.",
+      "url": "https://kiq.design/works/tokyo-color/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://kiq.design/works/tokyo-color/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "KiQ reinterpreted contemporary Tokyo streetscapes as patterns for Tokyo Yuzen textiles."
+        }
+      ]
+    },
+    {
+      "id": "kiq-kazashi",
+      "studioIds": [
+        "kiq"
+      ],
+      "type": "canonical-project",
+      "title": "Kazashi",
+      "summary": "KiQ developed a jewelry boutique prototype built around a tea room, with direction spanning space, product and identity.",
+      "url": "https://kiq.design/works/%E7%BF%B3-kazashi/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://kiq.design/works/%E7%BF%B3-kazashi/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "KiQ developed a jewelry boutique prototype built around a tea room, with direction spanning space, product and identity."
+        }
+      ]
+    },
+    {
+      "id": "ordinal-tanpera",
+      "studioIds": [
+        "ordinal"
+      ],
+      "type": "canonical-project",
+      "title": "X PERCENT’s The Tanpera",
+      "summary": "ORDINAL designed the second X PERCENT line’s packaging and shade names, referencing artists’ pigment tubes and wax seals.",
+      "url": "https://ordinal.kr/works/x-percent-2",
+      "relationship": "commissioned",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ordinal.kr/works/x-percent-2",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "ORDINAL designed the second X PERCENT line’s packaging and shade names, referencing artists’ pigment tubes and wax seals."
+        }
+      ]
+    },
+    {
+      "id": "ordinal-renuat",
+      "studioIds": [
+        "ordinal"
+      ],
+      "type": "canonical-project",
+      "title": "RENUAT",
+      "summary": "ORDINAL designed RENUAT’s identity and packaging using Art Nouveau framing and a bracket serif logotype.",
+      "url": "https://ordinal.kr/works/renuat",
+      "relationship": "commissioned",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://ordinal.kr/works/renuat",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "ORDINAL designed RENUAT’s identity and packaging using Art Nouveau framing and a bracket serif logotype."
+        }
+      ]
+    },
+    {
+      "id": "locus-retreat-on-the-main",
+      "studioIds": [
+        "locus-architecture-design"
+      ],
+      "type": "canonical-project",
+      "title": "Retreat on the Main",
+      "summary": "LOCUS adapted part of a former toy store and warehouse as apartments using a skylight and open-tread stairs.",
+      "url": "https://www.locus-ad.ca/work/retreat-on-the-main/",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.locus-ad.ca/work/retreat-on-the-main/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "LOCUS adapted part of a former toy store and warehouse as apartments using a skylight and open-tread stairs."
+        }
+      ]
+    },
+    {
+      "id": "locus-vues-saint-laurent",
+      "studioIds": [
+        "locus-architecture-design"
+      ],
+      "type": "canonical-project",
+      "title": "Vues sur Saint-Laurent",
+      "summary": "The mixed-use proposal divides its residential volume around a lightwell for daylight and ventilation.",
+      "url": "https://www.locus-ad.ca/work/vues-sur-saint-laurent/",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.locus-ad.ca/work/vues-sur-saint-laurent/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "The mixed-use proposal divides its residential volume around a lightwell for daylight and ventilation."
+        }
+      ]
+    },
+    {
+      "id": "xc-museum-of-uncertainty",
+      "studioIds": [
+        "xc-studio"
+      ],
+      "type": "research",
+      "title": "Museum of Uncertainty",
+      "summary": "X.C STUDIO developed an unbuilt competition proposal for a research campus at the La Brea Tar Pits.",
+      "url": "https://xc-studio.com/work/museum-of-uncertainty",
+      "relationship": "creator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://xc-studio.com/work/museum-of-uncertainty",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "X.C STUDIO developed an unbuilt competition proposal for a research campus at the La Brea Tar Pits."
+        }
+      ]
+    },
+    {
+      "id": "xc-the-folding-boat",
+      "studioIds": [
+        "xc-studio"
+      ],
+      "type": "research",
+      "title": "The Folding Boat",
+      "summary": "X.C STUDIO proposed a rowing centre, museum and neighbourhood community space under one folded metal roof.",
+      "url": "https://xc-studio.com/work/the-folding-boat",
+      "relationship": "creator",
+      "year": 2023,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://xc-studio.com/work/the-folding-boat",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "X.C STUDIO proposed a rowing centre, museum and neighbourhood community space under one folded metal roof."
+        }
+      ]
+    },
+    {
+      "id": "abbr-ames-design",
+      "studioIds": [
+        "abbreviated-projects"
+      ],
+      "type": "canonical-project",
+      "title": "Ames Design",
+      "summary": "Abbreviated Projects repositioned Ames Design, using kindness to connect its research-led interiors practice, identity and website.",
+      "url": "https://www.abbrprojects.com/projects/ames-design",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.abbrprojects.com/projects/ames-design",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Abbreviated Projects repositioned Ames Design, using kindness to connect its research-led interiors practice, identity and website."
+        }
+      ]
+    },
+    {
+      "id": "abbr-american-housing",
+      "studioIds": [
+        "abbreviated-projects"
+      ],
+      "type": "canonical-project",
+      "title": "The American Housing Corporation",
+      "summary": "Abbreviated Projects used details from American industrial posters and other references for the homebuilder’s identity.",
+      "url": "https://www.abbrprojects.com/projects/the-american-housing-corporation",
+      "relationship": "commissioned",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://www.abbrprojects.com/projects/the-american-housing-corporation",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Abbreviated Projects used details from American industrial posters and other references for the homebuilder’s identity."
+        }
+      ]
+    },
+    {
+      "id": "ahc-vroom-vroom",
+      "studioIds": [
+        "art-hub-copenhagen"
+      ],
+      "type": "cultural-initiative",
+      "title": "Vroom Vroom: A Total Story",
+      "summary": "Art Hub Copenhagen hosted artist Su Hui-Yu and Tofu Collective’s working television studio at Room Room.",
+      "url": "https://arthubcopenhagen.net/en/exhibition/vroom-vroom-a-total-story/",
+      "relationship": "collaborator",
+      "year": 2026,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://arthubcopenhagen.net/en/exhibition/vroom-vroom-a-total-story/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Art Hub Copenhagen hosted artist Su Hui-Yu and Tofu Collective’s working television studio at Room Room."
+        }
+      ]
+    },
+    {
+      "id": "ahc-dust-and-flow",
+      "studioIds": [
+        "art-hub-copenhagen"
+      ],
+      "type": "cultural-initiative",
+      "title": "Dust & Flow – Mud in the Earth System",
+      "summary": "Art Hub Copenhagen hosted Rikke Luther’s exhibition, with film, photography and textiles, at Room Room.",
+      "url": "https://arthubcopenhagen.net/en/exhibition/dust-flow-mud-in-the-earth-system/",
+      "relationship": "collaborator",
+      "year": 2025,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://arthubcopenhagen.net/en/exhibition/dust-flow-mud-in-the-earth-system/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Art Hub Copenhagen hosted Rikke Luther’s exhibition, with film, photography and textiles, at Room Room."
+        }
+      ]
+    },
+    {
+      "id": "mpr-canal-residency",
+      "studioIds": [
+        "montez-press-radio"
+      ],
+      "type": "cultural-initiative",
+      "title": "Canal Projects residency",
+      "summary": "Montez Press Radio curated a library residency programme at Canal Projects, asking collaborators to produce serial radio about mistranslation.",
+      "url": "https://canalprojects.org/library/montez-press-radioo",
+      "relationship": "collaborator",
+      "year": 2024,
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://canalprojects.org/library/montez-press-radioo",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Montez Press Radio curated a library residency programme at Canal Projects, asking collaborators to produce serial radio about mistranslation."
+        }
+      ]
+    },
+    {
+      "id": "mpr-bookshop-and-broadcasts",
+      "studioIds": [
+        "montez-press-radio"
+      ],
+      "type": "cultural-initiative",
+      "title": "Bookshop and Broadcasts",
+      "summary": "Montez Press and Montez Press Radio co-presented a week of broadcasts, bookshop events and performances at SET 91.",
+      "url": "https://setspace.uk/montez-press-x-mpr-bookshop-and-broadcasts-set-91-residency/",
+      "relationship": "collaborator",
+      "status": "reviewed",
+      "reviewConfirmed": true,
+      "evidence": [
+        {
+          "url": "https://setspace.uk/montez-press-x-mpr-bookshop-and-broadcasts-set-91-residency/",
+          "kind": "official",
+          "reviewedOn": "2026-12-04",
+          "claim": "Montez Press and Montez Press Radio co-presented a week of broadcasts, bookshop events and performances at SET 91."
         }
       ]
     }
