@@ -274,5 +274,5 @@ Use these exact statuses.
 
 - [x] Prepare the approved project paragraphs for Tadaima, KiQ and ORDINAL.
 - [x] Validate five additions against the directory registry and verify two official project sources for each.
-- [ ] Verify the eight profiles and directory inventory on the deployed preview and production site.
+- [x] Verify eight profiles and directory inventory on Preview `d31d262` and production `cbcb6aa`. GitHub checks and Preview Pages passed, all 83 local production suites passed, and production Pages succeeded. All eight URLs and 16 source links opened on the final verification. The directory and sitemap list the same 112 profiles.
 - [ ] Verify working project-specific links for Saika Katagiri Studio and founding evidence for ATOC PROJECTS.
