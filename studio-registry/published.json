@@ -2067,7 +2067,12 @@
       "overview": "Independent Seoul practice launched in 2026 with a focus on brand and packaging design.",
       "jobQuery": "ORDINAL",
       "website": "https://ordinal.kr/",
-      "foundingYear": 2026
+      "foundingYear": 2026,
+      "projectNarrative": "Leah Won uses packaging to give a product a recognizable character before it’s opened. For [[ordinal-tanpera]], ORDINAL took cues from artists’ paint tubes, naming shades after pigments and giving the tamper label the look of a wax seal. For [[ordinal-renuat]], it developed an identity and packaging that draw on French Art Nouveau and the lettering of an old apothecary.",
+      "selectedProjectIds": [
+        "ordinal-tanpera",
+        "ordinal-renuat"
+      ]
     },
     {
       "id": "wombot",
@@ -2534,10 +2539,15 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Tokyo design studio established in 2020, working across branding, interactive experiences and technology.",
+      "overview": "Akane Kikuchi founded KiQ in Tokyo in 2020. The studio works across brand identity, spatial experience and interaction design.",
       "jobQuery": "KiQ",
       "website": "https://kiq.design/",
-      "foundingYear": 2020
+      "foundingYear": 2020,
+      "projectNarrative": "The studio often starts with a familiar practice and sees what it can become in a new setting. For [[kiq-tokyo-color]], KiQ translated contemporary Tokyo streetscapes into textile patterns through the tradition of Tokyo Yuzen dyeing. For [[kiq-kazashi]], it developed a jewelry boutique prototype that took the tea room as a starting point for the space and identity.",
+      "selectedProjectIds": [
+        "kiq-tokyo-color",
+        "kiq-kazashi"
+      ]
     },
     {
       "id": "editspace",
@@ -3232,11 +3242,16 @@
         "reviewStatus": "official-practice-source"
       },
       "employerVerified": false,
-      "overview": "Copenhagen design practice and concept store bringing together original furniture, art and objects.",
+      "overview": "Tadaima is a Copenhagen design practice and shop founded by Hanne Berzant and her daughters, Josefine and Emma.",
       "jobQuery": "Tadaima",
       "website": "https://tadaimacph.com/",
       "foundingYear": 2022,
-      "foundingYearNote": "Official about page states 2022; external festival and collaborator sources state 2021. Exact year unresolved."
+      "foundingYearNote": "Official about page states 2022; external festival and collaborator sources state 2021. Exact year unresolved.",
+      "projectNarrative": "Its approach to furnishing a room starts with how pieces from different periods sit together. At the [[tadaima-apartment-store]], that idea takes up the second floor of a nineteenth-century building, with furniture, textiles and art arranged room by room. The [[tadaima-fredericia-collection]] brings the same attention to individual objects, including two hand-blown glass vases, a cushion and a throw.",
+      "selectedProjectIds": [
+        "tadaima-apartment-store",
+        "tadaima-fredericia-collection"
+      ]
     },
     {
       "id": "ark-forma",
@@ -3704,6 +3719,220 @@
         "house-of-leon-ceramic-table"
       ],
       "projectNarrative": "The collections take cues from particular places and ways of making. The [[house-of-leon-milan]] draws on Milan’s postwar architecture and pairs warm finishes with industrial materials. For the [[house-of-leon-ceramic-table]], the founders spent two years developing a design inspired by the soft edges of a ceramic model."
+    },
+    {
+      "id": "locus-architecture-design",
+      "slug": "locus-architecture-design",
+      "name": "LOCUS architecture + design",
+      "disciplines": [
+        "architecture",
+        "interior"
+      ],
+      "summary": "Architecture and building rehabilitation",
+      "aliases": [
+        "LOCUS",
+        "LOCUS architecture and design"
+      ],
+      "offices": [
+        {
+          "country": "CA",
+          "region": "Quebec",
+          "city": "Montreal",
+          "sourceUrl": "https://www.locus-ad.ca/contact/",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "ca--quebec--montreal"
+        }
+      ],
+      "source": {
+        "url": "https://www.locus-ad.ca/studio/",
+        "reviewedOn": "2026-12-04",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "LOCUS is a Montréal architecture practice founded in 2019, working on residential and commercial buildings.",
+      "jobQuery": "LOCUS architecture + design",
+      "website": "https://www.locus-ad.ca/",
+      "foundingYear": 2019,
+      "projectNarrative": "Two projects on Boulevard Saint-Laurent show how the studio gets daylight into deep urban lots. In [[locus-retreat-on-the-main]], a skylight and open-tread stairs bring light from the roof down into apartments in a former toy store and warehouse. For the proposed [[locus-vues-saint-laurent]], LOCUS cuts a lightwell into the middle of the residential volume, between the street-facing rooms and the more private rooms behind them.",
+      "selectedProjectIds": [
+        "locus-retreat-on-the-main",
+        "locus-vues-saint-laurent"
+      ]
+    },
+    {
+      "id": "xc-studio",
+      "slug": "xc-studio",
+      "name": "X.C STUDIO",
+      "disciplines": [
+        "architecture",
+        "interior",
+        "visual"
+      ],
+      "summary": "Architecture, images and objects",
+      "aliases": [
+        "X.C. Studio"
+      ],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "New York",
+          "sourceUrl": "https://xc-studio.com/contact",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "us--new-york--new-york"
+        },
+        {
+          "country": "US",
+          "region": "California",
+          "city": "Los Angeles",
+          "sourceUrl": "https://xc-studio.com/contact",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "us--california--los-angeles"
+        }
+      ],
+      "source": {
+        "url": "https://xc-studio.com/about",
+        "reviewedOn": "2026-12-04",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Architect and designer Xuechen Chen founded X.C STUDIO in New York in 2020 and now works between New York and Los Angeles.",
+      "jobQuery": "X.C STUDIO",
+      "website": "https://xc-studio.com/",
+      "foundingYear": 2020,
+      "projectNarrative": "Two unbuilt proposals ask how buildings can make room for people doing different things. The [[xc-museum-of-uncertainty]] takes the excavation at the La Brea Tar Pits as its starting point for a museum and research campus. [[xc-the-folding-boat]] brings a rowing team, a neighborhood gathering space and a small museum under one folded metal roof on the Harlem River.",
+      "selectedProjectIds": [
+        "xc-museum-of-uncertainty",
+        "xc-the-folding-boat"
+      ]
+    },
+    {
+      "id": "abbreviated-projects",
+      "slug": "abbreviated-projects",
+      "name": "Abbreviated Projects",
+      "disciplines": [
+        "visual",
+        "web"
+      ],
+      "summary": "Brand strategy, identity and websites",
+      "aliases": [
+        "Abbr. Projects"
+      ],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "New York",
+          "sourceUrl": "https://www.abbrprojects.com/",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "us--new-york--new-york"
+        },
+        {
+          "country": "US",
+          "region": "California",
+          "city": "Los Angeles",
+          "sourceUrl": "https://www.abbrprojects.com/",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "us--california--los-angeles"
+        }
+      ],
+      "source": {
+        "url": "https://www.abbrprojects.com/",
+        "reviewedOn": "2026-12-04",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Abbreviated Projects is a design studio founded in 2022, working across strategy, identity, writing and websites in New York and Los Angeles.",
+      "jobQuery": "Abbreviated Projects",
+      "website": "https://www.abbrprojects.com/",
+      "foundingYear": 2022,
+      "projectNarrative": "Its projects often begin by finding a clear way to describe a complicated business. For [[abbr-ames-design]], it used kindness as the thread connecting an interior design practice’s research, services and portfolio. For [[abbr-american-housing]], it drew on American industrial posters to introduce a company focused on building starter homes.",
+      "selectedProjectIds": [
+        "abbr-ames-design",
+        "abbr-american-housing"
+      ]
+    },
+    {
+      "id": "art-hub-copenhagen",
+      "slug": "art-hub-copenhagen",
+      "name": "Art Hub Copenhagen",
+      "disciplines": [
+        "culture",
+        "museum"
+      ],
+      "summary": "Contemporary art, residencies and exhibitions",
+      "aliases": [
+        "AHC"
+      ],
+      "offices": [
+        {
+          "country": "DK",
+          "region": "Capital Region",
+          "city": "Copenhagen",
+          "sourceUrl": "https://arthubcopenhagen.net/en/about-art-hub/",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "dk--capital-region--copenhagen"
+        }
+      ],
+      "source": {
+        "url": "https://arthubcopenhagen.net/en/about-art-hub/",
+        "reviewedOn": "2026-12-04",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Art Hub Copenhagen is a nonprofit founded by the Bikuben Foundation in 2018 to support artistic development through residencies, workshops and public programmes.",
+      "jobQuery": "Art Hub Copenhagen",
+      "website": "https://arthubcopenhagen.net/en/",
+      "foundingYear": 2018,
+      "projectNarrative": "Its exhibition space, Room Room, gives artists room to change how an exhibition is made. For [[ahc-vroom-vroom]], artist Su Hui-Yu and Tofu Collective curators Martin Wendelbo and Regen Li turned the gallery into a working television studio. Rikke Luther’s [[ahc-dust-and-flow]] brought film, photography and textiles together around research into mud and deep time.",
+      "selectedProjectIds": [
+        "ahc-vroom-vroom",
+        "ahc-dust-and-flow"
+      ]
+    },
+    {
+      "id": "montez-press-radio",
+      "slug": "montez-press-radio",
+      "name": "Montez Press Radio",
+      "disciplines": [
+        "culture"
+      ],
+      "summary": "Experimental radio and performance",
+      "aliases": [
+        "MPR"
+      ],
+      "offices": [
+        {
+          "country": "US",
+          "region": "New York",
+          "city": "New York",
+          "sourceUrl": "https://radio.montezpress.com/",
+          "reviewedOn": "2026-12-04",
+          "kind": "office",
+          "cityId": "us--new-york--new-york"
+        }
+      ],
+      "source": {
+        "url": "https://www.montezpress.com/material/montez-press-radio/",
+        "reviewedOn": "2026-12-04",
+        "reviewStatus": "official-practice-source"
+      },
+      "employerVerified": false,
+      "overview": "Montez Press Radio began in New York in 2018 as an experimental broadcasting and performance platform.",
+      "jobQuery": "Montez Press Radio",
+      "website": "https://radio.montezpress.com/",
+      "foundingYear": 2018,
+      "projectNarrative": "Its programmes often give an in-person gathering a second life on air. During its [[mpr-canal-residency]], it invited collaborators to make a series of broadcasts about mistranslation and misinterpretation. For [[mpr-bookshop-and-broadcasts]], Montez Press and the station brought a bookshop, live radio and performances into a week-long residency at SET 91 in London.",
+      "selectedProjectIds": [
+        "mpr-canal-residency",
+        "mpr-bookshop-and-broadcasts"
+      ]
     }
   ]
 }

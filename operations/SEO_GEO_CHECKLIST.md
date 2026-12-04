@@ -269,3 +269,10 @@ Use these exact statuses.
 3. Verify the Preview binding before schema or source maintenance. Keep the existing Jobs, Studio and Article interface, search, filters, saved/opened/viewed, paid placement and Signal accent. Keep current release and sourcing protections.
 4. Track weekly sitemap-eligible and indexed URLs by family, excluded reasons, non-branded impressions/clicks, verified active/expired/duplicate inventory, source freshness, p75 CWV where available, API/D1 usage, Apply clicks and paid order outcomes. Track Bing AI citations and identifiable AI referrals separately. Start with a dated 28-day Search Console/Bing baseline and report progress at the same cadence.
 5. When a status changes, record the check that justifies it, any approval still needed and the next smallest task. A deployment check, Production behavior, search index coverage and outcome trends each need their own evidence.
+
+## Milestone · 4 December profile confirmation batch
+
+- [x] Prepare the approved project paragraphs for Tadaima, KiQ and ORDINAL.
+- [x] Validate five additions against the directory registry and verify two official project sources for each.
+- [ ] Verify the eight profiles and directory inventory on the deployed preview and production site.
+- [ ] Verify working project-specific links for Saika Katagiri Studio and founding evidence for ATOC PROJECTS.
