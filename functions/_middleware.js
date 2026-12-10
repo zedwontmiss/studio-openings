@@ -10,6 +10,11 @@ import {applyOutreachPolicy} from '../lib/outreach-policy.js';
 
 const pages = new Set([...INDEXABLE_PAGE_PATHS, '/scene', '/scene-guidelines', '/scene-contributors', ...LOCAL_PATHS]);
 
+// Owner-requested pause. Keep published inventory available without contacting its upstream sources.
+const externalJobFeeds = new Set(['/api/jobs', '/api/ai-jobs', '/api/direct-jobs', '/api/firm-jobs', '/api/source-jobs']);
+const sourcingActions = new Set(['/api/ingest-sources', '/api/inventory-probe', '/api/refresh-inventory-snapshot']);
+const pausedSourcingHeaders = {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow','X-Content-Type-Options':'nosniff'};
+
 export async function onRequest(context) {
   const {hostname, pathname} = new URL(context.request.url);
   if(/^\/weekly(?:\.html|\/index\.html|\/)?$/i.test(pathname)&&!reviewHost(hostname))return new Response('Not found',{status:404,headers:{'cache-control':'no-store','x-robots-tag':'noindex, nofollow'}});
@@ -20,6 +25,15 @@ export async function onRequest(context) {
   if(alias&&['GET','HEAD'].includes(context.request.method)){
     const destination=new URL(context.request.url);destination.pathname=alias;
     return new Response(null,{status:308,headers:{location:destination.href,'cache-control':'no-store','x-robots-tag':hostname==='s-o.app'?'noindex':'noindex, nofollow'}});
+  }
+  const route = pathname.replace(/\/$/, '');
+  if (externalJobFeeds.has(route) && ['GET','HEAD'].includes(context.request.method)) {
+    const body = context.request.method === 'HEAD' ? null : JSON.stringify({jobs:[], sources:[], paused:true});
+    return new Response(body, {headers:pausedSourcingHeaders});
+  }
+  if (reviewHost(hostname) && (sourcingActions.has(route) || (route === '/api/source-registry' && context.request.method === 'POST'))) {
+    const body = context.request.method === 'HEAD' ? null : JSON.stringify({ok:false, error:'Sourcing is paused.'});
+    return new Response(body, {status:503, headers:pausedSourcingHeaders});
   }
   let response = await applyOutreachPolicy(await context.next(),pathname);
   if ((pathname==='/'||pathname==='/index.html') && !new URL(context.request.url).searchParams.has('city') && context.request.method==='GET' && (hostname!=='s-o.app'||context.env?.PUBLIC_INVENTORY_ENABLED==='true')) response=await seedHomepage(response,context);
